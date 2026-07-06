@@ -3,7 +3,10 @@
   "industries": [
     {
       "id": "memory",
-      "name": { "zh": "記憶體", "en": "Memory" },
+      "name": {
+        "zh": "記憶體",
+        "en": "Memory"
+      },
       "shortName": "DRAM / NAND / HBM",
       "color": "#2563eb",
       "summary": {
@@ -11,13 +14,22 @@
         "en": "Covers DRAM, NAND Flash, HBM and specialty memory. The supply base is concentrated in Korea, the United States, Japan, Taiwan and China, with AI servers pushing HBM to the center of capacity allocation."
       },
       "keyQuestions": [
-        { "zh": "哪些國家掌握 DRAM / NAND / HBM 的主力產能？", "en": "Which countries control core DRAM, NAND and HBM capacity?" },
-        { "zh": "哪些公司是 AI 記憶體與企業 SSD 的關鍵供應商？", "en": "Which companies supply AI memory and enterprise SSDs?" }
+        {
+          "zh": "哪些國家掌握 DRAM / NAND / HBM 的主力產能？",
+          "en": "Which countries control core DRAM, NAND and HBM capacity?"
+        },
+        {
+          "zh": "哪些公司是 AI 記憶體與企業 SSD 的關鍵供應商？",
+          "en": "Which companies supply AI memory and enterprise SSDs?"
+        }
       ]
     },
     {
       "id": "power-semiconductors",
-      "name": { "zh": "功率元件", "en": "Power Semiconductors" },
+      "name": {
+        "zh": "功率元件",
+        "en": "Power Semiconductors"
+      },
       "shortName": "Si / SiC / GaN",
       "color": "#dc2626",
       "summary": {
@@ -25,13 +37,22 @@
         "en": "Covers IGBT, MOSFET, SiC, GaN and power modules. Vehicle electrification, server power, renewables and industrial drives are the main demand engines."
       },
       "keyQuestions": [
-        { "zh": "哪些國家掌握車用與工業功率元件供應？", "en": "Which countries anchor automotive and industrial power semiconductor supply?" },
-        { "zh": "SiC 與 GaN 供應鏈集中在哪些公司與區域？", "en": "Where are SiC and GaN supply chains concentrated?" }
+        {
+          "zh": "哪些國家掌握車用與工業功率元件供應？",
+          "en": "Which countries anchor automotive and industrial power semiconductor supply?"
+        },
+        {
+          "zh": "SiC 與 GaN 供應鏈集中在哪些公司與區域？",
+          "en": "Where are SiC and GaN supply chains concentrated?"
+        }
       ]
     },
     {
       "id": "passive-components",
-      "name": { "zh": "被動元件", "en": "Passive Components" },
+      "name": {
+        "zh": "被動元件",
+        "en": "Passive Components"
+      },
       "shortName": "MLCC / Resistors / Inductors",
       "color": "#7c3aed",
       "summary": {
@@ -39,8 +60,14 @@
         "en": "Covers MLCCs, resistors, inductors and protection devices. Japanese, Taiwanese, Korean and US companies play central roles in automotive, industrial, server and consumer electronics supply chains."
       },
       "keyQuestions": [
-        { "zh": "高階 MLCC 與車用被動元件主要由誰供應？", "en": "Who supplies high-end MLCC and automotive passive components?" },
-        { "zh": "哪些國家在被動元件品類與產能上最完整？", "en": "Which countries have the broadest passive-component portfolios and capacity?" }
+        {
+          "zh": "高階 MLCC 與車用被動元件主要由誰供應？",
+          "en": "Who supplies high-end MLCC and automotive passive components?"
+        },
+        {
+          "zh": "哪些國家在被動元件品類與產能上最完整？",
+          "en": "Which countries have the broadest passive-component portfolios and capacity?"
+        }
       ]
     }
   ],
@@ -48,163 +75,1204 @@
     {
       "iso3": "KOR",
       "iso2": "KR",
-      "name": { "zh": "韓國", "en": "South Korea" },
-      "strength": { "memory": 98, "power-semiconductors": 42, "passive-components": 72 },
-      "headline": { "zh": "全球記憶體核心基地，並具備高階 MLCC 與電子零組件供應能力。", "en": "A core global memory base with meaningful high-end MLCC and electronics component supply." },
+      "name": {
+        "zh": "韓國",
+        "en": "South Korea"
+      },
+      "strength": {
+        "memory": 98,
+        "power-semiconductors": 42,
+        "passive-components": 72
+      },
+      "headline": {
+        "zh": "全球記憶體核心基地，並具備高階 MLCC 與電子零組件供應能力。",
+        "en": "A core global memory base with meaningful high-end MLCC and electronics component supply."
+      },
       "roles": [
-        { "industryId": "memory", "label": { "zh": "DRAM / NAND / HBM 主力", "en": "DRAM / NAND / HBM leader" } },
-        { "industryId": "passive-components", "label": { "zh": "MLCC 與模組供應", "en": "MLCC and module supply" } }
+        {
+          "industryId": "memory",
+          "label": {
+            "zh": "DRAM / NAND / HBM 主力",
+            "en": "DRAM / NAND / HBM leader"
+          }
+        },
+        {
+          "industryId": "passive-components",
+          "label": {
+            "zh": "MLCC 與模組供應",
+            "en": "MLCC and module supply"
+          }
+        }
       ],
-      "source": { "label": "Samsung Semiconductor / SK hynix product portfolios", "url": "https://semiconductor.samsung.com/us/dram/", "year": 2026, "confidence": "high" }
+      "source": {
+        "label": "Samsung Semiconductor / SK hynix product portfolios",
+        "url": "https://semiconductor.samsung.com/us/dram/",
+        "year": 2026,
+        "confidence": "high",
+        "accessed": "2026-07-06"
+      }
     },
     {
       "iso3": "JPN",
       "iso2": "JP",
-      "name": { "zh": "日本", "en": "Japan" },
-      "strength": { "memory": 78, "power-semiconductors": 92, "passive-components": 96 },
-      "headline": { "zh": "在 NAND、功率半導體與被動元件三條供應鏈都具備深厚基礎。", "en": "A deep supply base across NAND, power semiconductors and passive components." },
+      "name": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "strength": {
+        "memory": 78,
+        "power-semiconductors": 92,
+        "passive-components": 96
+      },
+      "headline": {
+        "zh": "在 NAND、功率半導體與被動元件三條供應鏈都具備深厚基礎。",
+        "en": "A deep supply base across NAND, power semiconductors and passive components."
+      },
       "roles": [
-        { "industryId": "memory", "label": { "zh": "NAND 與材料設備樞紐", "en": "NAND plus materials and equipment hub" } },
-        { "industryId": "power-semiconductors", "label": { "zh": "車用與工業功率元件", "en": "Automotive and industrial power devices" } },
-        { "industryId": "passive-components", "label": { "zh": "高階 MLCC / 電感 / 電容", "en": "High-end MLCC, inductors and capacitors" } }
+        {
+          "industryId": "memory",
+          "label": {
+            "zh": "NAND 與材料設備樞紐",
+            "en": "NAND plus materials and equipment hub"
+          }
+        },
+        {
+          "industryId": "power-semiconductors",
+          "label": {
+            "zh": "車用與工業功率元件",
+            "en": "Automotive and industrial power devices"
+          }
+        },
+        {
+          "industryId": "passive-components",
+          "label": {
+            "zh": "高階 MLCC / 電感 / 電容",
+            "en": "High-end MLCC, inductors and capacitors"
+          }
+        }
       ],
-      "source": { "label": "Kioxia / Murata / ROHM product portfolios", "url": "https://www.kioxia.com/en-jp/business/memory.html", "year": 2026, "confidence": "high" }
+      "source": {
+        "label": "Kioxia / Murata / ROHM product portfolios",
+        "url": "https://www.kioxia.com/en-jp/business/memory.html",
+        "year": 2026,
+        "confidence": "high",
+        "accessed": "2026-07-06"
+      }
     },
     {
       "iso3": "TWN",
       "iso2": "TW",
-      "name": { "zh": "台灣", "en": "Taiwan" },
-      "strength": { "memory": 72, "power-semiconductors": 58, "passive-components": 88 },
-      "headline": { "zh": "具備利基型記憶體、封測、被動元件與功率 IC 生態系。", "en": "A strong ecosystem for specialty memory, packaging/test, passives and power ICs." },
+      "name": {
+        "zh": "台灣",
+        "en": "Taiwan"
+      },
+      "strength": {
+        "memory": 72,
+        "power-semiconductors": 58,
+        "passive-components": 88
+      },
+      "headline": {
+        "zh": "具備利基型記憶體、封測、被動元件與功率 IC 生態系。",
+        "en": "A strong ecosystem for specialty memory, packaging/test, passives and power ICs."
+      },
       "roles": [
-        { "industryId": "memory", "label": { "zh": "利基 DRAM / NOR Flash", "en": "Specialty DRAM and NOR Flash" } },
-        { "industryId": "passive-components", "label": { "zh": "MLCC / 電阻 / 電感供應", "en": "MLCC, resistor and inductor supply" } },
-        { "industryId": "power-semiconductors", "label": { "zh": "功率 IC 與封測支援", "en": "Power IC and packaging support" } }
+        {
+          "industryId": "memory",
+          "label": {
+            "zh": "利基 DRAM / NOR Flash",
+            "en": "Specialty DRAM and NOR Flash"
+          }
+        },
+        {
+          "industryId": "passive-components",
+          "label": {
+            "zh": "MLCC / 電阻 / 電感供應",
+            "en": "MLCC, resistor and inductor supply"
+          }
+        },
+        {
+          "industryId": "power-semiconductors",
+          "label": {
+            "zh": "功率 IC 與封測支援",
+            "en": "Power IC and packaging support"
+          }
+        }
       ],
-      "source": { "label": "Nanya / Winbond / Yageo public product portfolios", "url": "https://www.nanya.com/en/Product/List", "year": 2026, "confidence": "high" }
+      "source": {
+        "label": "Nanya product portfolio",
+        "url": "https://www.nanya.com/en/Product",
+        "year": 2026,
+        "confidence": "medium",
+        "accessed": "2026-07-06"
+      }
     },
     {
       "iso3": "USA",
       "iso2": "US",
-      "name": { "zh": "美國", "en": "United States" },
-      "strength": { "memory": 84, "power-semiconductors": 86, "passive-components": 64 },
-      "headline": { "zh": "Micron、onsemi、Wolfspeed、Vishay 等公司使美國同時具備記憶體、功率與被動元件能量。", "en": "Micron, onsemi, Wolfspeed and Vishay give the US meaningful exposure across memory, power and passive components." },
+      "name": {
+        "zh": "美國",
+        "en": "United States"
+      },
+      "strength": {
+        "memory": 84,
+        "power-semiconductors": 86,
+        "passive-components": 64
+      },
+      "headline": {
+        "zh": "Micron、onsemi、Wolfspeed、Vishay 等公司使美國同時具備記憶體、功率與被動元件能量。",
+        "en": "Micron, onsemi, Wolfspeed and Vishay give the US meaningful exposure across memory, power and passive components."
+      },
       "roles": [
-        { "industryId": "memory", "label": { "zh": "DRAM / NAND / HBM 供應商", "en": "DRAM, NAND and HBM supplier" } },
-        { "industryId": "power-semiconductors", "label": { "zh": "SiC / MOSFET / 車用功率", "en": "SiC, MOSFET and automotive power" } },
-        { "industryId": "passive-components", "label": { "zh": "分立與被動元件供應", "en": "Discrete and passive component supply" } }
+        {
+          "industryId": "memory",
+          "label": {
+            "zh": "DRAM / NAND / HBM 供應商",
+            "en": "DRAM, NAND and HBM supplier"
+          }
+        },
+        {
+          "industryId": "power-semiconductors",
+          "label": {
+            "zh": "SiC / MOSFET / 車用功率",
+            "en": "SiC, MOSFET and automotive power"
+          }
+        },
+        {
+          "industryId": "passive-components",
+          "label": {
+            "zh": "分立與被動元件供應",
+            "en": "Discrete and passive component supply"
+          }
+        }
       ],
-      "source": { "label": "Micron / onsemi / Wolfspeed / Vishay product portfolios", "url": "https://www.micron.com/products", "year": 2026, "confidence": "high" }
+      "source": {
+        "label": "Micron / onsemi / Wolfspeed / Vishay product portfolios",
+        "url": "https://www.micron.com/products",
+        "year": 2026,
+        "confidence": "high",
+        "accessed": "2026-07-06"
+      }
     },
     {
       "iso3": "CHN",
       "iso2": "CN",
-      "name": { "zh": "中國", "en": "China" },
-      "strength": { "memory": 68, "power-semiconductors": 62, "passive-components": 58 },
-      "headline": { "zh": "在 NAND、功率元件與基礎被動元件上快速擴張，但高階供應仍受技術與設備限制。", "en": "Expanding in NAND, power devices and baseline passives, while advanced supply remains constrained by technology and equipment access." },
+      "name": {
+        "zh": "中國",
+        "en": "China"
+      },
+      "strength": {
+        "memory": 68,
+        "power-semiconductors": 62,
+        "passive-components": 58
+      },
+      "headline": {
+        "zh": "在 NAND、功率元件與基礎被動元件上快速擴張，但高階供應仍受技術與設備限制。",
+        "en": "Expanding in NAND, power devices and baseline passives, while advanced supply remains constrained by technology and equipment access."
+      },
       "roles": [
-        { "industryId": "memory", "label": { "zh": "NAND 與本土記憶體供應", "en": "NAND and domestic memory supply" } },
-        { "industryId": "power-semiconductors", "label": { "zh": "本土功率元件擴產", "en": "Domestic power-device expansion" } },
-        { "industryId": "passive-components", "label": { "zh": "成熟型被動元件產能", "en": "Mature passive component capacity" } }
+        {
+          "industryId": "memory",
+          "label": {
+            "zh": "NAND 與本土記憶體供應",
+            "en": "NAND and domestic memory supply"
+          }
+        },
+        {
+          "industryId": "power-semiconductors",
+          "label": {
+            "zh": "本土功率元件擴張，新增士蘭微與斯達作為種子樣本",
+            "en": "Domestic power-device expansion, with Silan and StarPower added as seed samples."
+          }
+        },
+        {
+          "industryId": "passive-components",
+          "label": {
+            "zh": "成熟型被動元件產能",
+            "en": "Mature passive component capacity"
+          }
+        }
       ],
-      "source": { "label": "YMTC company profile", "url": "https://www.ymtc.com/en/", "year": 2026, "confidence": "medium" }
+      "source": {
+        "label": "YMTC company profile",
+        "url": "https://www.ymtc.com/en/",
+        "year": 2026,
+        "confidence": "medium",
+        "accessed": "2026-07-06"
+      }
     },
     {
       "iso3": "DEU",
       "iso2": "DE",
-      "name": { "zh": "德國", "en": "Germany" },
-      "strength": { "memory": 18, "power-semiconductors": 94, "passive-components": 54 },
-      "headline": { "zh": "歐洲功率半導體重鎮，Infineon 與 Bosch 支撐車用與工業應用。", "en": "A European power-semiconductor anchor, with Infineon and Bosch supporting automotive and industrial applications." },
+      "name": {
+        "zh": "德國",
+        "en": "Germany"
+      },
+      "strength": {
+        "memory": 18,
+        "power-semiconductors": 94,
+        "passive-components": 54
+      },
+      "headline": {
+        "zh": "歐洲功率半導體重鎮，Infineon 與 Bosch 支撐車用與工業應用。",
+        "en": "A European power-semiconductor anchor, with Infineon and Bosch supporting automotive and industrial applications."
+      },
       "roles": [
-        { "industryId": "power-semiconductors", "label": { "zh": "車用 / 工業功率元件", "en": "Automotive and industrial power semiconductors" } }
+        {
+          "industryId": "power-semiconductors",
+          "label": {
+            "zh": "車用 / 工業功率元件",
+            "en": "Automotive and industrial power semiconductors"
+          }
+        }
       ],
-      "source": { "label": "Infineon power products", "url": "https://www.infineon.com/cms/en/product/power/", "year": 2026, "confidence": "high" }
+      "source": {
+        "label": "Infineon power products",
+        "url": "https://www.infineon.com/cms/en/product/power/",
+        "year": 2026,
+        "confidence": "high",
+        "accessed": "2026-07-06"
+      }
     },
     {
       "iso3": "CHE",
       "iso2": "CH",
-      "name": { "zh": "瑞士", "en": "Switzerland" },
-      "strength": { "memory": 12, "power-semiconductors": 74, "passive-components": 36 },
-      "headline": { "zh": "STMicroelectronics 使瑞士在歐洲功率與混合訊號半導體版圖中具代表性。", "en": "STMicroelectronics gives Switzerland a visible role in Europe's power and mixed-signal semiconductor map." },
+      "name": {
+        "zh": "瑞士",
+        "en": "Switzerland"
+      },
+      "strength": {
+        "memory": 12,
+        "power-semiconductors": 74,
+        "passive-components": 36
+      },
+      "headline": {
+        "zh": "STMicroelectronics 使瑞士在歐洲功率與混合訊號半導體版圖中具代表性。",
+        "en": "STMicroelectronics gives Switzerland a visible role in Europe's power and mixed-signal semiconductor map."
+      },
       "roles": [
-        { "industryId": "power-semiconductors", "label": { "zh": "歐洲功率半導體公司總部", "en": "European power semiconductor headquarters role" } }
+        {
+          "industryId": "power-semiconductors",
+          "label": {
+            "zh": "歐洲功率半導體公司總部",
+            "en": "European power semiconductor headquarters role"
+          }
+        }
       ],
-      "source": { "label": "STMicroelectronics power management", "url": "https://www.st.com/en/power-management.html", "year": 2026, "confidence": "medium" }
+      "source": {
+        "label": "STMicroelectronics power management",
+        "url": "https://www.st.com/en/power-management.html",
+        "year": 2026,
+        "confidence": "medium",
+        "accessed": "2026-07-06"
+      }
     },
     {
       "iso3": "MYS",
       "iso2": "MY",
-      "name": { "zh": "馬來西亞", "en": "Malaysia" },
-      "strength": { "memory": 46, "power-semiconductors": 74, "passive-components": 38 },
-      "headline": { "zh": "東南亞重要封測與功率半導體製造基地，服務全球車用與工業供應鏈。", "en": "A Southeast Asian manufacturing and assembly base for power semiconductors and broader electronics supply chains." },
+      "name": {
+        "zh": "馬來西亞",
+        "en": "Malaysia"
+      },
+      "strength": {
+        "memory": 46,
+        "power-semiconductors": 74,
+        "passive-components": 38
+      },
+      "headline": {
+        "zh": "東南亞重要封測與功率半導體製造基地，服務全球車用與工業供應鏈。",
+        "en": "A Southeast Asian manufacturing and assembly base for power semiconductors and broader electronics supply chains."
+      },
       "roles": [
-        { "industryId": "power-semiconductors", "label": { "zh": "功率元件製造 / 封測", "en": "Power device manufacturing and assembly/test" } },
-        { "industryId": "memory", "label": { "zh": "記憶體後段與模組支援", "en": "Memory back-end and module support" } }
+        {
+          "industryId": "power-semiconductors",
+          "label": {
+            "zh": "功率元件製造 / 封測",
+            "en": "Power device manufacturing and assembly/test"
+          }
+        },
+        {
+          "industryId": "memory",
+          "label": {
+            "zh": "記憶體後段與模組支援",
+            "en": "Memory back-end and module support"
+          }
+        }
       ],
-      "source": { "label": "Infineon Kulim investment announcements", "url": "https://www.infineon.com/cms/en/about-infineon/press/press-releases/", "year": 2026, "confidence": "medium" }
+      "source": {
+        "label": "Infineon Kulim investment announcements",
+        "url": "https://www.infineon.com/cms/en/about-infineon/press/press-releases/",
+        "year": 2026,
+        "confidence": "medium",
+        "accessed": "2026-07-06"
+      }
     },
     {
       "iso3": "PHL",
       "iso2": "PH",
-      "name": { "zh": "菲律賓", "en": "Philippines" },
-      "strength": { "memory": 32, "power-semiconductors": 66, "passive-components": 34 },
-      "headline": { "zh": "美日歐半導體公司在菲律賓布局封裝、測試與功率相關製造。", "en": "A back-end semiconductor and power-related manufacturing node for US, Japanese and European companies." },
+      "name": {
+        "zh": "菲律賓",
+        "en": "Philippines"
+      },
+      "strength": {
+        "memory": 32,
+        "power-semiconductors": 66,
+        "passive-components": 34
+      },
+      "headline": {
+        "zh": "美日歐半導體公司在菲律賓布局封裝、測試與功率相關製造。",
+        "en": "A back-end semiconductor and power-related manufacturing node for US, Japanese and European companies."
+      },
       "roles": [
-        { "industryId": "power-semiconductors", "label": { "zh": "功率與分立元件後段製造", "en": "Power and discrete back-end manufacturing" } }
+        {
+          "industryId": "power-semiconductors",
+          "label": {
+            "zh": "功率與分立元件後段製造",
+            "en": "Power and discrete back-end manufacturing"
+          }
+        }
       ],
-      "source": { "label": "onsemi manufacturing footprint", "url": "https://www.onsemi.com/company/about-onsemi/manufacturing", "year": 2026, "confidence": "medium" }
+      "source": {
+        "label": "onsemi manufacturing footprint",
+        "url": "https://www.onsemi.com/company/about-onsemi/manufacturing",
+        "year": 2026,
+        "confidence": "medium",
+        "accessed": "2026-07-06"
+      }
     },
     {
       "iso3": "THA",
       "iso2": "TH",
-      "name": { "zh": "泰國", "en": "Thailand" },
-      "strength": { "memory": 28, "power-semiconductors": 40, "passive-components": 62 },
-      "headline": { "zh": "東南亞電子零組件與被動元件製造基地之一。", "en": "One of Southeast Asia's electronics and passive-component manufacturing bases." },
+      "name": {
+        "zh": "泰國",
+        "en": "Thailand"
+      },
+      "strength": {
+        "memory": 28,
+        "power-semiconductors": 40,
+        "passive-components": 62
+      },
+      "headline": {
+        "zh": "東南亞電子零組件與被動元件製造基地之一。",
+        "en": "One of Southeast Asia's electronics and passive-component manufacturing bases."
+      },
       "roles": [
-        { "industryId": "passive-components", "label": { "zh": "被動元件與電子零組件製造", "en": "Passive component and electronics manufacturing" } }
+        {
+          "industryId": "passive-components",
+          "label": {
+            "zh": "被動元件與電子零組件製造",
+            "en": "Passive component and electronics manufacturing"
+          }
+        }
       ],
-      "source": { "label": "Yageo global manufacturing footprint", "url": "https://www.yageo.com/en/About/GlobalOperations", "year": 2026, "confidence": "medium" }
+      "source": {
+        "label": "Yageo Group global network",
+        "url": "https://yageogroup.com/en/about/global-network",
+        "year": 2026,
+        "confidence": "medium",
+        "accessed": "2026-07-06"
+      }
     },
     {
-      "iso3": "SGP",
-      "iso2": "SG",
-      "name": { "zh": "新加坡", "en": "Singapore" },
-      "strength": { "memory": 64, "power-semiconductors": 58, "passive-components": 32 },
-      "headline": { "zh": "記憶體與半導體製造、區域營運及供應鏈管理樞紐。", "en": "A manufacturing, regional operations and supply-chain management hub for memory and semiconductors." },
+      "iso3": "NLD",
+      "iso2": "NL",
+      "name": {
+        "zh": "荷蘭",
+        "en": "Netherlands"
+      },
+      "strength": {
+        "memory": 6,
+        "power-semiconductors": 55,
+        "passive-components": 20
+      },
+      "headline": {
+        "zh": "Nexperia 讓荷蘭在分立元件與功率半導體供應中具備可見角色。",
+        "en": "Nexperia gives the Netherlands a visible role in discrete and power semiconductor supply."
+      },
       "roles": [
-        { "industryId": "memory", "label": { "zh": "記憶體製造與區域營運", "en": "Memory manufacturing and regional operations" } },
-        { "industryId": "power-semiconductors", "label": { "zh": "功率與混合訊號製造支援", "en": "Power and mixed-signal manufacturing support" } }
+        {
+          "industryId": "power-semiconductors",
+          "label": {
+            "zh": "分立元件、MOSFET 與保護元件供應",
+            "en": "Discrete, MOSFET and protection-device supply"
+          }
+        }
       ],
-      "source": { "label": "Micron Singapore operations", "url": "https://www.micron.com/about/locations/singapore", "year": 2026, "confidence": "medium" }
+      "source": {
+        "label": "Nexperia products",
+        "url": "https://www.nexperia.com/products",
+        "year": 2026,
+        "confidence": "high",
+        "accessed": "2026-07-06"
+      }
     }
   ],
   "companies": [
-    { "id": "samsung-electronics", "name": "Samsung Electronics", "countryIso3": "KOR", "industries": ["memory", "passive-components"], "segments": ["DRAM", "NAND", "HBM", "MLCC"], "role": { "zh": "記憶體龍頭之一，並透過 Samsung Electro-Mechanics 供應 MLCC。", "en": "One of the leading memory suppliers, with MLCC exposure through Samsung Electro-Mechanics." }, "source": { "label": "Samsung Semiconductor DRAM", "url": "https://semiconductor.samsung.com/us/dram/", "year": 2026, "confidence": "high" } },
-    { "id": "sk-hynix", "name": "SK hynix", "countryIso3": "KOR", "industries": ["memory"], "segments": ["DRAM", "NAND", "HBM"], "role": { "zh": "AI 伺服器 HBM 與 DRAM / NAND 重要供應商。", "en": "A major supplier of HBM for AI servers as well as DRAM and NAND." }, "source": { "label": "SK hynix products", "url": "https://www.skhynix.com/products.do", "year": 2026, "confidence": "high" } },
-    { "id": "micron", "name": "Micron Technology", "countryIso3": "USA", "industries": ["memory"], "segments": ["DRAM", "NAND", "HBM", "SSD"], "role": { "zh": "美國記憶體核心公司，產品涵蓋 DRAM、NAND、HBM 與 SSD。", "en": "The core US memory company across DRAM, NAND, HBM and SSDs." }, "source": { "label": "Micron products", "url": "https://www.micron.com/products", "year": 2026, "confidence": "high" } },
-    { "id": "kioxia", "name": "Kioxia", "countryIso3": "JPN", "industries": ["memory"], "segments": ["NAND", "SSD"], "role": { "zh": "源自 Toshiba Memory 的 NAND Flash 與 SSD 供應商。", "en": "A NAND Flash and SSD supplier originating from Toshiba Memory." }, "source": { "label": "Kioxia memory products", "url": "https://www.kioxia.com/en-jp/business/memory.html", "year": 2026, "confidence": "high" } },
-    { "id": "western-digital", "name": "Western Digital", "countryIso3": "USA", "industries": ["memory"], "segments": ["NAND", "SSD", "storage"], "role": { "zh": "以 NAND、SSD 與儲存產品連接資料中心與消費市場。", "en": "Connects data-center and consumer markets through NAND, SSD and storage products." }, "source": { "label": "Western Digital products", "url": "https://www.westerndigital.com/products", "year": 2026, "confidence": "high" } },
-    { "id": "ymtc", "name": "YMTC", "countryIso3": "CHN", "industries": ["memory"], "segments": ["3D NAND"], "role": { "zh": "中國本土 3D NAND 記憶體公司。", "en": "A China-based 3D NAND memory company." }, "source": { "label": "YMTC company site", "url": "https://www.ymtc.com/en/", "year": 2026, "confidence": "medium" } },
-    { "id": "nanya", "name": "Nanya Technology", "countryIso3": "TWN", "industries": ["memory"], "segments": ["DRAM", "specialty DRAM"], "role": { "zh": "台灣利基型 DRAM 代表公司。", "en": "A representative Taiwanese specialty DRAM supplier." }, "source": { "label": "Nanya products", "url": "https://www.nanya.com/en/Product/List", "year": 2026, "confidence": "high" } },
-    { "id": "winbond", "name": "Winbond", "countryIso3": "TWN", "industries": ["memory"], "segments": ["NOR Flash", "NAND", "specialty DRAM"], "role": { "zh": "台灣利基記憶體與 NOR Flash 供應商。", "en": "A Taiwanese supplier of specialty memory and NOR Flash." }, "source": { "label": "Winbond products", "url": "https://www.winbond.com/hq/product/", "year": 2026, "confidence": "high" } },
-    { "id": "infineon", "name": "Infineon Technologies", "countryIso3": "DEU", "industries": ["power-semiconductors"], "segments": ["IGBT", "MOSFET", "SiC", "power modules"], "role": { "zh": "車用、工業與能源功率半導體核心供應商。", "en": "A core automotive, industrial and energy power-semiconductor supplier." }, "source": { "label": "Infineon power products", "url": "https://www.infineon.com/cms/en/product/power/", "year": 2026, "confidence": "high" } },
-    { "id": "stmicroelectronics", "name": "STMicroelectronics", "countryIso3": "CHE", "industries": ["power-semiconductors"], "segments": ["MOSFET", "SiC", "power management"], "role": { "zh": "歐洲功率管理、SiC 與車用半導體供應商。", "en": "A European supplier of power management, SiC and automotive semiconductors." }, "source": { "label": "ST power management", "url": "https://www.st.com/en/power-management.html", "year": 2026, "confidence": "high" } },
-    { "id": "onsemi", "name": "onsemi", "countryIso3": "USA", "industries": ["power-semiconductors"], "segments": ["SiC", "IGBT", "MOSFET", "sensors"], "role": { "zh": "車用與工業功率、感測與 SiC 供應商。", "en": "A supplier of automotive and industrial power, sensing and SiC devices." }, "source": { "label": "onsemi power management", "url": "https://www.onsemi.com/solutions/power-management", "year": 2026, "confidence": "high" } },
-    { "id": "wolfspeed", "name": "Wolfspeed", "countryIso3": "USA", "industries": ["power-semiconductors"], "segments": ["SiC wafers", "SiC MOSFET", "power modules"], "role": { "zh": "SiC 晶圓、元件與模組供應商。", "en": "A supplier of SiC wafers, devices and modules." }, "source": { "label": "Wolfspeed power products", "url": "https://www.wolfspeed.com/products/power/", "year": 2026, "confidence": "high" } },
-    { "id": "rohm", "name": "ROHM", "countryIso3": "JPN", "industries": ["power-semiconductors"], "segments": ["SiC", "MOSFET", "power IC"], "role": { "zh": "日本 SiC、功率 IC 與分立元件供應商。", "en": "A Japanese supplier of SiC, power ICs and discrete devices." }, "source": { "label": "ROHM SiC products", "url": "https://www.rohm.com/products/sic-power-devices", "year": 2026, "confidence": "high" } },
-    { "id": "mitsubishi-electric", "name": "Mitsubishi Electric", "countryIso3": "JPN", "industries": ["power-semiconductors"], "segments": ["power modules", "IGBT", "SiC"], "role": { "zh": "工業與車用功率模組供應商。", "en": "A supplier of industrial and automotive power modules." }, "source": { "label": "Mitsubishi Electric semiconductors", "url": "https://www.mitsubishielectric.com/semiconductors/", "year": 2026, "confidence": "high" } },
-    { "id": "fuji-electric", "name": "Fuji Electric", "countryIso3": "JPN", "industries": ["power-semiconductors"], "segments": ["IGBT", "power modules", "SiC"], "role": { "zh": "工業、能源與車用功率模組供應商。", "en": "A supplier of industrial, energy and automotive power modules." }, "source": { "label": "Fuji Electric semiconductors", "url": "https://www.fujielectric.com/products/semiconductor/", "year": 2026, "confidence": "high" } },
-    { "id": "toshiba-devices", "name": "Toshiba Electronic Devices", "countryIso3": "JPN", "industries": ["power-semiconductors"], "segments": ["MOSFET", "discrete", "power IC"], "role": { "zh": "日本分立與功率元件供應商。", "en": "A Japanese supplier of discrete and power devices." }, "source": { "label": "Toshiba semiconductors", "url": "https://toshiba.semicon-storage.com/", "year": 2026, "confidence": "high" } },
-    { "id": "bosch", "name": "Bosch Semiconductors", "countryIso3": "DEU", "industries": ["power-semiconductors"], "segments": ["automotive semiconductors", "power"], "role": { "zh": "車用半導體與功率相關製造能力。", "en": "Automotive semiconductor and power-related manufacturing capability." }, "source": { "label": "Bosch Semiconductors", "url": "https://www.bosch-semiconductors.com/", "year": 2026, "confidence": "medium" } },
-    { "id": "murata", "name": "Murata", "countryIso3": "JPN", "industries": ["passive-components"], "segments": ["MLCC", "inductors", "filters"], "role": { "zh": "高階 MLCC 與電子零組件龍頭之一。", "en": "One of the leaders in high-end MLCCs and electronic components." }, "source": { "label": "Murata MLCC products", "url": "https://www.murata.com/en-us/products/capacitor/mlcc", "year": 2026, "confidence": "high" } },
-    { "id": "tdk", "name": "TDK", "countryIso3": "JPN", "industries": ["passive-components"], "segments": ["MLCC", "inductors", "sensors"], "role": { "zh": "電容、電感、感測與磁性元件供應商。", "en": "A supplier of capacitors, inductors, sensors and magnetic components." }, "source": { "label": "TDK MLCC products", "url": "https://www.tdk-electronics.tdk.com/en/capacitors/mlcc", "year": 2026, "confidence": "high" } },
-    { "id": "taiyo-yuden", "name": "Taiyo Yuden", "countryIso3": "JPN", "industries": ["passive-components"], "segments": ["MLCC", "inductors"], "role": { "zh": "MLCC 與電感供應商。", "en": "A supplier of MLCCs and inductors." }, "source": { "label": "Taiyo Yuden capacitor products", "url": "https://www.yuden.co.jp/ut/product/category/capacitor/", "year": 2026, "confidence": "high" } },
-    { "id": "samsung-electro-mechanics", "name": "Samsung Electro-Mechanics", "countryIso3": "KOR", "industries": ["passive-components"], "segments": ["MLCC", "camera modules", "substrates"], "role": { "zh": "韓國 MLCC 與電子零組件供應商。", "en": "A Korean supplier of MLCCs and electronic components." }, "source": { "label": "Samsung Electro-Mechanics MLCC", "url": "https://www.samsungsem.com/global/product/passive-component/mlcc.do", "year": 2026, "confidence": "high" } },
-    { "id": "yageo", "name": "Yageo", "countryIso3": "TWN", "industries": ["passive-components"], "segments": ["MLCC", "resistors", "inductors"], "role": { "zh": "台灣被動元件集團，產品涵蓋電容、電阻、電感。", "en": "A Taiwanese passive-component group covering capacitors, resistors and inductors." }, "source": { "label": "Yageo products", "url": "https://www.yageo.com/en/Product", "year": 2026, "confidence": "high" } },
-    { "id": "walsin", "name": "Walsin Technology", "countryIso3": "TWN", "industries": ["passive-components"], "segments": ["MLCC", "resistors", "RF components"], "role": { "zh": "台灣 MLCC、電阻與 RF 被動元件供應商。", "en": "A Taiwanese supplier of MLCCs, resistors and RF passive components." }, "source": { "label": "Walsin products", "url": "https://www.passivecomponent.com/en-global/product", "year": 2026, "confidence": "high" } },
-    { "id": "vishay", "name": "Vishay", "countryIso3": "USA", "industries": ["passive-components", "power-semiconductors"], "segments": ["resistors", "capacitors", "diodes", "MOSFET"], "role": { "zh": "跨被動元件與分立半導體的美國供應商。", "en": "A US supplier spanning passive components and discrete semiconductors." }, "source": { "label": "Vishay products", "url": "https://www.vishay.com/en/products/", "year": 2026, "confidence": "high" } },
-    { "id": "kyocera-avx", "name": "KYOCERA AVX", "countryIso3": "JPN", "industries": ["passive-components"], "segments": ["capacitors", "filters", "connectors"], "role": { "zh": "電容、濾波與互連元件供應商。", "en": "A supplier of capacitors, filters and interconnect components." }, "source": { "label": "KYOCERA AVX products", "url": "https://www.kyocera-avx.com/products/", "year": 2026, "confidence": "high" } },
-    { "id": "panasonic-industry", "name": "Panasonic Industry", "countryIso3": "JPN", "industries": ["passive-components"], "segments": ["capacitors", "resistors", "inductors"], "role": { "zh": "工業與車用電子零組件供應商。", "en": "A supplier of industrial and automotive electronic components." }, "source": { "label": "Panasonic Industry products", "url": "https://industrial.panasonic.com/ww/products/pt", "year": 2026, "confidence": "high" } },
-    { "id": "littelfuse", "name": "Littelfuse", "countryIso3": "USA", "industries": ["passive-components", "power-semiconductors"], "segments": ["protection devices", "switches", "power semiconductors"], "role": { "zh": "保護元件與功率半導體供應商。", "en": "A supplier of protection devices and power semiconductors." }, "source": { "label": "Littelfuse products", "url": "https://www.littelfuse.com/products.aspx", "year": 2026, "confidence": "high" } }
+    {
+      "id": "samsung-electronics",
+      "name": "Samsung Electronics",
+      "countryIso3": "KOR",
+      "industries": [
+        "memory",
+        "passive-components"
+      ],
+      "segments": [
+        "DRAM",
+        "NAND",
+        "HBM",
+        "MLCC"
+      ],
+      "role": {
+        "zh": "記憶體龍頭之一，並透過 Samsung Electro-Mechanics 供應 MLCC。",
+        "en": "One of the leading memory suppliers, with MLCC exposure through Samsung Electro-Mechanics."
+      },
+      "source": {
+        "label": "Samsung Semiconductor DRAM",
+        "url": "https://semiconductor.samsung.com/us/dram/",
+        "year": 2026,
+        "confidence": "high",
+        "accessed": "2026-07-06"
+      }
+    },
+    {
+      "id": "sk-hynix",
+      "name": "SK hynix",
+      "countryIso3": "KOR",
+      "industries": [
+        "memory"
+      ],
+      "segments": [
+        "DRAM",
+        "NAND",
+        "HBM"
+      ],
+      "role": {
+        "zh": "AI 伺服器 HBM 與 DRAM / NAND 重要供應商。",
+        "en": "A major supplier of HBM for AI servers as well as DRAM and NAND."
+      },
+      "source": {
+        "label": "SK hynix product portal",
+        "url": "https://product.skhynix.com/",
+        "year": 2026,
+        "confidence": "medium",
+        "accessed": "2026-07-06"
+      }
+    },
+    {
+      "id": "micron",
+      "name": "Micron Technology",
+      "countryIso3": "USA",
+      "industries": [
+        "memory"
+      ],
+      "segments": [
+        "DRAM",
+        "NAND",
+        "HBM",
+        "SSD"
+      ],
+      "role": {
+        "zh": "美國記憶體核心公司，產品涵蓋 DRAM、NAND、HBM 與 SSD。",
+        "en": "The core US memory company across DRAM, NAND, HBM and SSDs."
+      },
+      "source": {
+        "label": "Micron products",
+        "url": "https://www.micron.com/products",
+        "year": 2026,
+        "confidence": "high",
+        "accessed": "2026-07-06"
+      }
+    },
+    {
+      "id": "kioxia",
+      "name": "Kioxia",
+      "countryIso3": "JPN",
+      "industries": [
+        "memory"
+      ],
+      "segments": [
+        "NAND",
+        "SSD"
+      ],
+      "role": {
+        "zh": "源自 Toshiba Memory 的 NAND Flash 與 SSD 供應商。",
+        "en": "A NAND Flash and SSD supplier originating from Toshiba Memory."
+      },
+      "source": {
+        "label": "Kioxia memory products",
+        "url": "https://www.kioxia.com/en-jp/business/memory.html",
+        "year": 2026,
+        "confidence": "high",
+        "accessed": "2026-07-06"
+      }
+    },
+    {
+      "id": "western-digital",
+      "name": "Western Digital",
+      "countryIso3": "USA",
+      "industries": [
+        "memory"
+      ],
+      "segments": [
+        "HDD",
+        "legacy flash separation",
+        "storage"
+      ],
+      "role": {
+        "zh": "資料修正：Western Digital 的 Flash / NAND 業務已於 2025 年分拆至 SanDisk；此條保留作為儲存產業脈絡，不視為當前 NAND 供應商。",
+        "en": "Data correction: Western Digital separated its Flash / NAND business into SanDisk in 2025; this entry is retained as storage-industry context, not as a current NAND supplier."
+      },
+      "source": {
+        "label": "Western Digital 2025 press releases",
+        "url": "https://www.westerndigital.com/company/newsroom/press-releases/2025",
+        "year": 2025,
+        "confidence": "medium",
+        "accessed": "2026-07-06"
+      }
+    },
+    {
+      "id": "ymtc",
+      "name": "YMTC",
+      "countryIso3": "CHN",
+      "industries": [
+        "memory"
+      ],
+      "segments": [
+        "3D NAND"
+      ],
+      "role": {
+        "zh": "中國本土 3D NAND 記憶體公司。",
+        "en": "A China-based 3D NAND memory company."
+      },
+      "source": {
+        "label": "YMTC company site",
+        "url": "https://www.ymtc.com/en/",
+        "year": 2026,
+        "confidence": "medium",
+        "accessed": "2026-07-06"
+      }
+    },
+    {
+      "id": "nanya",
+      "name": "Nanya Technology",
+      "countryIso3": "TWN",
+      "industries": [
+        "memory"
+      ],
+      "segments": [
+        "DRAM",
+        "specialty DRAM"
+      ],
+      "role": {
+        "zh": "台灣利基型 DRAM 代表公司。",
+        "en": "A representative Taiwanese specialty DRAM supplier."
+      },
+      "source": {
+        "label": "Nanya products",
+        "url": "https://www.nanya.com/en/Product",
+        "year": 2026,
+        "confidence": "high",
+        "accessed": "2026-07-06"
+      }
+    },
+    {
+      "id": "winbond",
+      "name": "Winbond",
+      "countryIso3": "TWN",
+      "industries": [
+        "memory"
+      ],
+      "segments": [
+        "NOR Flash",
+        "NAND",
+        "specialty DRAM"
+      ],
+      "role": {
+        "zh": "台灣利基記憶體與 NOR Flash 供應商。",
+        "en": "A Taiwanese supplier of specialty memory and NOR Flash."
+      },
+      "source": {
+        "label": "Winbond products",
+        "url": "https://www.winbond.com/hq/product/",
+        "year": 2026,
+        "confidence": "high",
+        "accessed": "2026-07-06"
+      }
+    },
+    {
+      "id": "infineon",
+      "name": "Infineon Technologies",
+      "countryIso3": "DEU",
+      "industries": [
+        "power-semiconductors"
+      ],
+      "segments": [
+        "IGBT",
+        "MOSFET",
+        "SiC",
+        "power modules"
+      ],
+      "role": {
+        "zh": "車用、工業與能源功率半導體核心供應商。",
+        "en": "A core automotive, industrial and energy power-semiconductor supplier."
+      },
+      "source": {
+        "label": "Infineon power products",
+        "url": "https://www.infineon.com/cms/en/product/power/",
+        "year": 2026,
+        "confidence": "high",
+        "accessed": "2026-07-06"
+      }
+    },
+    {
+      "id": "stmicroelectronics",
+      "name": "STMicroelectronics",
+      "countryIso3": "CHE",
+      "industries": [
+        "power-semiconductors"
+      ],
+      "segments": [
+        "MOSFET",
+        "SiC",
+        "power management"
+      ],
+      "role": {
+        "zh": "歐洲功率管理、SiC 與車用半導體供應商。",
+        "en": "A European supplier of power management, SiC and automotive semiconductors."
+      },
+      "source": {
+        "label": "ST power management",
+        "url": "https://www.st.com/en/power-management.html",
+        "year": 2026,
+        "confidence": "high",
+        "accessed": "2026-07-06"
+      }
+    },
+    {
+      "id": "onsemi",
+      "name": "onsemi",
+      "countryIso3": "USA",
+      "industries": [
+        "power-semiconductors"
+      ],
+      "segments": [
+        "SiC",
+        "IGBT",
+        "MOSFET",
+        "sensors"
+      ],
+      "role": {
+        "zh": "車用與工業功率、感測與 SiC 供應商。",
+        "en": "A supplier of automotive and industrial power, sensing and SiC devices."
+      },
+      "source": {
+        "label": "onsemi power management",
+        "url": "https://www.onsemi.com/solutions/power-management",
+        "year": 2026,
+        "confidence": "high",
+        "accessed": "2026-07-06"
+      }
+    },
+    {
+      "id": "wolfspeed",
+      "name": "Wolfspeed",
+      "countryIso3": "USA",
+      "industries": [
+        "power-semiconductors"
+      ],
+      "segments": [
+        "SiC wafers",
+        "SiC MOSFET",
+        "power modules"
+      ],
+      "role": {
+        "zh": "SiC 晶圓、元件與模組供應商。",
+        "en": "A supplier of SiC wafers, devices and modules."
+      },
+      "source": {
+        "label": "Wolfspeed power products",
+        "url": "https://www.wolfspeed.com/products/power/",
+        "year": 2026,
+        "confidence": "high",
+        "accessed": "2026-07-06"
+      }
+    },
+    {
+      "id": "rohm",
+      "name": "ROHM",
+      "countryIso3": "JPN",
+      "industries": [
+        "power-semiconductors"
+      ],
+      "segments": [
+        "SiC",
+        "MOSFET",
+        "power IC"
+      ],
+      "role": {
+        "zh": "日本 SiC、功率 IC 與分立元件供應商。",
+        "en": "A Japanese supplier of SiC, power ICs and discrete devices."
+      },
+      "source": {
+        "label": "ROHM SiC products",
+        "url": "https://www.rohm.com/products/sic-power-devices",
+        "year": 2026,
+        "confidence": "high",
+        "accessed": "2026-07-06"
+      }
+    },
+    {
+      "id": "mitsubishi-electric",
+      "name": "Mitsubishi Electric",
+      "countryIso3": "JPN",
+      "industries": [
+        "power-semiconductors"
+      ],
+      "segments": [
+        "power modules",
+        "IGBT",
+        "SiC"
+      ],
+      "role": {
+        "zh": "工業與車用功率模組供應商。",
+        "en": "A supplier of industrial and automotive power modules."
+      },
+      "source": {
+        "label": "Mitsubishi Electric semiconductors",
+        "url": "https://www.mitsubishielectric.com/semiconductors/",
+        "year": 2026,
+        "confidence": "high",
+        "accessed": "2026-07-06"
+      }
+    },
+    {
+      "id": "fuji-electric",
+      "name": "Fuji Electric",
+      "countryIso3": "JPN",
+      "industries": [
+        "power-semiconductors"
+      ],
+      "segments": [
+        "IGBT",
+        "power modules",
+        "SiC"
+      ],
+      "role": {
+        "zh": "工業、能源與車用功率模組供應商。",
+        "en": "A supplier of industrial, energy and automotive power modules."
+      },
+      "source": {
+        "label": "Fuji Electric semiconductors",
+        "url": "https://www.fujielectric.com/products/semiconductor/",
+        "year": 2026,
+        "confidence": "high",
+        "accessed": "2026-07-06"
+      }
+    },
+    {
+      "id": "toshiba-devices",
+      "name": "Toshiba Electronic Devices",
+      "countryIso3": "JPN",
+      "industries": [
+        "power-semiconductors"
+      ],
+      "segments": [
+        "MOSFET",
+        "discrete",
+        "power IC"
+      ],
+      "role": {
+        "zh": "日本分立與功率元件供應商。",
+        "en": "A Japanese supplier of discrete and power devices."
+      },
+      "source": {
+        "label": "Toshiba semiconductors",
+        "url": "https://toshiba.semicon-storage.com/",
+        "year": 2026,
+        "confidence": "high",
+        "accessed": "2026-07-06"
+      }
+    },
+    {
+      "id": "bosch",
+      "name": "Bosch Semiconductors",
+      "countryIso3": "DEU",
+      "industries": [
+        "power-semiconductors"
+      ],
+      "segments": [
+        "automotive semiconductors",
+        "power"
+      ],
+      "role": {
+        "zh": "車用半導體與功率相關製造能力。",
+        "en": "Automotive semiconductor and power-related manufacturing capability."
+      },
+      "source": {
+        "label": "Bosch Semiconductors",
+        "url": "https://www.bosch-semiconductors.com/",
+        "year": 2026,
+        "confidence": "medium",
+        "accessed": "2026-07-06"
+      }
+    },
+    {
+      "id": "murata",
+      "name": "Murata",
+      "countryIso3": "JPN",
+      "industries": [
+        "passive-components"
+      ],
+      "segments": [
+        "MLCC",
+        "inductors",
+        "filters"
+      ],
+      "role": {
+        "zh": "高階 MLCC 與電子零組件龍頭之一。",
+        "en": "One of the leaders in high-end MLCCs and electronic components."
+      },
+      "source": {
+        "label": "Murata MLCC products",
+        "url": "https://www.murata.com/en-us/products/capacitor/mlcc",
+        "year": 2026,
+        "confidence": "high",
+        "accessed": "2026-07-06"
+      }
+    },
+    {
+      "id": "tdk",
+      "name": "TDK",
+      "countryIso3": "JPN",
+      "industries": [
+        "passive-components"
+      ],
+      "segments": [
+        "MLCC",
+        "inductors",
+        "sensors"
+      ],
+      "role": {
+        "zh": "電容、電感、感測與磁性元件供應商。",
+        "en": "A supplier of capacitors, inductors, sensors and magnetic components."
+      },
+      "source": {
+        "label": "TDK Electronics product catalog",
+        "url": "https://www.tdk-electronics.tdk.com/en/530498/products/product-catalog",
+        "year": 2026,
+        "confidence": "medium",
+        "accessed": "2026-07-06"
+      }
+    },
+    {
+      "id": "taiyo-yuden",
+      "name": "Taiyo Yuden",
+      "countryIso3": "JPN",
+      "industries": [
+        "passive-components"
+      ],
+      "segments": [
+        "MLCC",
+        "inductors"
+      ],
+      "role": {
+        "zh": "MLCC 與電感供應商。",
+        "en": "A supplier of MLCCs and inductors."
+      },
+      "source": {
+        "label": "Taiyo Yuden capacitor products",
+        "url": "https://www.yuden.co.jp/ut/product/category/capacitor/",
+        "year": 2026,
+        "confidence": "high",
+        "accessed": "2026-07-06"
+      }
+    },
+    {
+      "id": "samsung-electro-mechanics",
+      "name": "Samsung Electro-Mechanics",
+      "countryIso3": "KOR",
+      "industries": [
+        "passive-components"
+      ],
+      "segments": [
+        "MLCC",
+        "camera modules",
+        "substrates"
+      ],
+      "role": {
+        "zh": "韓國 MLCC 與電子零組件供應商。",
+        "en": "A Korean supplier of MLCCs and electronic components."
+      },
+      "source": {
+        "label": "Samsung Electro-Mechanics MLCC",
+        "url": "https://www.samsungsem.com/global/product/passive-component/mlcc.do",
+        "year": 2026,
+        "confidence": "high",
+        "accessed": "2026-07-06"
+      }
+    },
+    {
+      "id": "yageo",
+      "name": "Yageo",
+      "countryIso3": "TWN",
+      "industries": [
+        "passive-components"
+      ],
+      "segments": [
+        "MLCC",
+        "resistors",
+        "inductors"
+      ],
+      "role": {
+        "zh": "台灣被動元件集團，產品涵蓋電容、電阻、電感。",
+        "en": "A Taiwanese passive-component group covering capacitors, resistors and inductors."
+      },
+      "source": {
+        "label": "Yageo Group products",
+        "url": "https://yageogroup.com/en/product",
+        "year": 2026,
+        "confidence": "high",
+        "accessed": "2026-07-06"
+      }
+    },
+    {
+      "id": "walsin",
+      "name": "Walsin Technology",
+      "countryIso3": "TWN",
+      "industries": [
+        "passive-components"
+      ],
+      "segments": [
+        "MLCC",
+        "resistors",
+        "RF components"
+      ],
+      "role": {
+        "zh": "台灣 MLCC、電阻與 RF 被動元件供應商。",
+        "en": "A Taiwanese supplier of MLCCs, resistors and RF passive components."
+      },
+      "source": {
+        "label": "Walsin products",
+        "url": "https://www.passivecomponent.com/product-chart/",
+        "year": 2026,
+        "confidence": "high",
+        "accessed": "2026-07-06"
+      }
+    },
+    {
+      "id": "vishay",
+      "name": "Vishay",
+      "countryIso3": "USA",
+      "industries": [
+        "passive-components",
+        "power-semiconductors"
+      ],
+      "segments": [
+        "resistors",
+        "capacitors",
+        "diodes",
+        "MOSFET"
+      ],
+      "role": {
+        "zh": "跨被動元件與分立半導體的美國供應商。",
+        "en": "A US supplier spanning passive components and discrete semiconductors."
+      },
+      "source": {
+        "label": "Vishay products",
+        "url": "https://www.vishay.com/en/",
+        "year": 2026,
+        "confidence": "high",
+        "accessed": "2026-07-06"
+      }
+    },
+    {
+      "id": "kyocera-avx",
+      "name": "KYOCERA AVX",
+      "countryIso3": "JPN",
+      "industries": [
+        "passive-components"
+      ],
+      "segments": [
+        "capacitors",
+        "filters",
+        "connectors"
+      ],
+      "role": {
+        "zh": "電容、濾波與互連元件供應商。",
+        "en": "A supplier of capacitors, filters and interconnect components."
+      },
+      "source": {
+        "label": "KYOCERA AVX products",
+        "url": "https://www.kyocera-avx.com/products/",
+        "year": 2026,
+        "confidence": "high",
+        "accessed": "2026-07-06"
+      }
+    },
+    {
+      "id": "panasonic-industry",
+      "name": "Panasonic Industry",
+      "countryIso3": "JPN",
+      "industries": [
+        "passive-components"
+      ],
+      "segments": [
+        "capacitors",
+        "resistors",
+        "inductors"
+      ],
+      "role": {
+        "zh": "工業與車用電子零組件供應商。",
+        "en": "A supplier of industrial and automotive electronic components."
+      },
+      "source": {
+        "label": "Panasonic Industry products",
+        "url": "https://industrial.panasonic.com/ww/products",
+        "year": 2026,
+        "confidence": "high",
+        "accessed": "2026-07-06"
+      }
+    },
+    {
+      "id": "littelfuse",
+      "name": "Littelfuse",
+      "countryIso3": "USA",
+      "industries": [
+        "passive-components",
+        "power-semiconductors"
+      ],
+      "segments": [
+        "protection devices",
+        "switches",
+        "power semiconductors"
+      ],
+      "role": {
+        "zh": "保護元件與功率半導體供應商。",
+        "en": "A supplier of protection devices and power semiconductors."
+      },
+      "source": {
+        "label": "Littelfuse products",
+        "url": "https://www.littelfuse.com/products.aspx",
+        "year": 2026,
+        "confidence": "high",
+        "accessed": "2026-07-06"
+      }
+    },
+    {
+      "id": "sandisk",
+      "name": "SanDisk",
+      "countryIso3": "USA",
+      "industries": [
+        "memory"
+      ],
+      "segments": [
+        "NAND",
+        "SSD",
+        "flash storage"
+      ],
+      "role": {
+        "zh": "承接 2025 年自 Western Digital 分拆後的 Flash / NAND 與儲存產品脈絡。",
+        "en": "Carries the Flash / NAND and storage-product context after the 2025 separation from Western Digital."
+      },
+      "source": {
+        "label": "SanDisk about us",
+        "url": "https://www.sandisk.com/company/about-us",
+        "year": 2026,
+        "confidence": "medium",
+        "accessed": "2026-07-06"
+      }
+    },
+    {
+      "id": "cxmt",
+      "name": "CXMT",
+      "countryIso3": "CHN",
+      "industries": [
+        "memory"
+      ],
+      "segments": [
+        "DRAM"
+      ],
+      "role": {
+        "zh": "中國 DRAM 代表公司，補上 MVP 原本只列 YMTC 的缺口。",
+        "en": "A representative China-based DRAM company, filling the MVP gap where only YMTC was listed."
+      },
+      "source": {
+        "label": "CXMT company site",
+        "url": "https://www.cxmt.com/en/",
+        "year": 2026,
+        "confidence": "medium",
+        "accessed": "2026-07-06"
+      }
+    },
+    {
+      "id": "nexperia",
+      "name": "Nexperia",
+      "countryIso3": "NLD",
+      "industries": [
+        "power-semiconductors"
+      ],
+      "segments": [
+        "discrete",
+        "MOSFET",
+        "protection devices"
+      ],
+      "role": {
+        "zh": "荷蘭分立元件、MOSFET 與保護元件供應商。",
+        "en": "A Netherlands-based supplier of discretes, MOSFETs and protection devices."
+      },
+      "source": {
+        "label": "Nexperia products",
+        "url": "https://www.nexperia.com/products",
+        "year": 2026,
+        "confidence": "high",
+        "accessed": "2026-07-06"
+      }
+    },
+    {
+      "id": "silan-microelectronics",
+      "name": "Silan Microelectronics",
+      "countryIso3": "CHN",
+      "industries": [
+        "power-semiconductors"
+      ],
+      "segments": [
+        "power IC",
+        "discrete",
+        "MOSFET"
+      ],
+      "role": {
+        "zh": "中國功率 IC 與分立元件供應商。",
+        "en": "A China-based supplier of power ICs and discrete devices."
+      },
+      "source": {
+        "label": "Silan Microelectronics",
+        "url": "https://www.silan.com.cn/en/",
+        "year": 2026,
+        "confidence": "medium",
+        "accessed": "2026-07-06"
+      }
+    },
+    {
+      "id": "star-power",
+      "name": "StarPower Semiconductor",
+      "countryIso3": "CHN",
+      "industries": [
+        "power-semiconductors"
+      ],
+      "segments": [
+        "IGBT",
+        "power modules"
+      ],
+      "role": {
+        "zh": "中國 IGBT 與功率模組供應商。",
+        "en": "A China-based supplier of IGBT and power modules."
+      },
+      "source": {
+        "label": "StarPower Semiconductor",
+        "url": "https://www.star-power.com/en",
+        "year": 2026,
+        "confidence": "medium",
+        "accessed": "2026-07-06"
+      }
+    }
   ]
 }

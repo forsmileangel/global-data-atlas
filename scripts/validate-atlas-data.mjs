@@ -1,13 +1,21 @@
 import { readFileSync } from 'node:fs'
 
 const data = JSON.parse(readFileSync(new URL('../src/data/atlas.json', import.meta.url), 'utf8'))
+const worldGeo = JSON.parse(readFileSync(new URL('../public/data/world.geo.json', import.meta.url), 'utf8'))
 const errors = []
+const warnings = []
 const industryIds = new Set()
 const countryIds = new Set()
 const confidenceValues = new Set(['high', 'medium', 'low'])
+const geoIso3 = new Set((worldGeo.features ?? []).map((feature) => feature?.properties?.iso3).filter(Boolean))
+let sawEditorialStrength = false
 
 function fail(message) {
   errors.push(message)
+}
+
+function warn(message) {
+  warnings.push(message)
 }
 
 function isObject(value) {
@@ -37,6 +45,9 @@ function checkSource(source, path) {
   }
   if (!confidenceValues.has(source.confidence)) {
     fail(`${path}.confidence must be high, medium, or low`)
+  }
+  if (typeof source.accessed !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(source.accessed)) {
+    fail(`${path}.accessed must be YYYY-MM-DD`)
   }
   try {
     const url = new URL(source.url)
@@ -72,6 +83,7 @@ for (const [index, country] of (data.countries ?? []).entries()) {
   const path = `countries[${index}]`
   if (!/^[A-Z]{3}$/.test(country.iso3 ?? '')) fail(`${path}.iso3 must be ISO-3`)
   if (!/^[A-Z]{2}$/.test(country.iso2 ?? '')) fail(`${path}.iso2 must be ISO-2`)
+  if (country.iso3 && !geoIso3.has(country.iso3)) fail(`${path}.iso3 is not present in world.geo.json`)
   if (countryIds.has(country.iso3)) fail(`${path}.iso3 is duplicated`)
   countryIds.add(country.iso3)
   checkLocalized(country.name, `${path}.name`)
@@ -87,6 +99,7 @@ for (const [index, country] of (data.countries ?? []).entries()) {
         fail(`${path}.strength.${industryId} must be 0-100`)
       }
     }
+    sawEditorialStrength = true
   }
 
   if (!Array.isArray(country.roles)) {
@@ -126,6 +139,8 @@ if (errors.length > 0) {
   process.exit(1)
 }
 
+if (sawEditorialStrength) warn('Country strength values are editorial MVP scores, not source-backed market share')
+for (const warning of warnings) console.warn(`Warning: ${warning}`)
 console.log(
   `Atlas data OK: ${data.industries.length} industries, ${data.countries.length} countries, ${data.companies.length} companies.`
 )

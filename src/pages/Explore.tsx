@@ -36,7 +36,7 @@ export default function Explore() {
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
             <h2 className="text-xl font-bold text-stone-950">重點國家總覽</h2>
-            <p className="mt-1 text-sm text-stone-500">國家角色以人工整理來源建立，可作為後續擴充資料庫的種子資料。</p>
+            <p className="mt-1 text-sm text-stone-500">國家角色以人工整理來源建立；表格數字是 MVP 編輯評分，尚非市佔或產能資料。</p>
           </div>
           <Link to="/companies" className="text-sm font-semibold text-brand-700 hover:underline">
             查看公司目錄

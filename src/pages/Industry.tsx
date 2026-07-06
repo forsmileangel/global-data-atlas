@@ -40,6 +40,9 @@ export default function Industry() {
           <p className="text-sm font-semibold text-brand-700">{industry.shortName}</p>
           <h1 className="mt-2 text-3xl font-bold text-stone-950">{pick('zh', industry.name)}</h1>
           <p className="mt-4 text-sm leading-7 text-stone-600">{pick('zh', industry.summary)}</p>
+          <p className="mt-4 rounded-xl border border-amber-200 bg-amber-50 px-3 py-2 text-xs leading-5 text-amber-900">
+            注意：本頁的國家數字目前是 MVP 編輯評分，用來協助探索與排序；它不是市佔率、產能或營收占比。
+          </p>
           <div className="mt-5 space-y-2">
             {industry.keyQuestions.map((question) => (
               <p key={question.zh} className="rounded-xl bg-stone-50 px-3 py-2 text-sm text-stone-700">
@@ -66,7 +69,7 @@ export default function Industry() {
                 <div className="flex items-center gap-2">
                   <Flag iso2={country.iso2} />
                   <span className="font-semibold text-stone-950">{pick('zh', country.name)}</span>
-                  <span className="ml-auto text-xs font-bold text-brand-700">{country.strength[industry.id]}</span>
+                    <span className="ml-auto text-xs font-bold text-brand-700">編輯評分 {country.strength[industry.id]}</span>
                 </div>
                 <div className="mt-2 h-2 overflow-hidden rounded-full bg-stone-100">
                   <div className="h-full rounded-full bg-brand-500" style={{ width: `${country.strength[industry.id]}%` }} />
@@ -115,7 +118,7 @@ export default function Industry() {
               className="rounded-xl border border-stone-100 p-4 text-sm transition hover:border-brand-200 hover:bg-stone-50"
             >
               <span className="font-semibold text-stone-900">{source.label}</span>
-              <span className="ml-2 text-xs text-stone-400">{source.year}</span>
+              <span className="ml-2 text-xs text-stone-400">{source.year} · accessed {source.accessed}</span>
               <span className="ml-2 rounded-full bg-brand-50 px-2 py-0.5 text-xs font-semibold text-brand-700">
                 可信度 {confidenceLabel(source.confidence, 'zh')}
               </span>

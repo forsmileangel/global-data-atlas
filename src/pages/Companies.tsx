@@ -115,7 +115,7 @@ export default function Companies() {
               </div>
 
               <a href={company.source.url} target="_blank" rel="noreferrer" className="mt-4 block text-xs text-stone-500 hover:text-brand-700">
-                {company.source.label} · {company.source.year} · 可信度 {confidenceLabel(company.source.confidence, 'zh')}
+                {company.source.label} · {company.source.year} · accessed {company.source.accessed} · 可信度 {confidenceLabel(company.source.confidence, 'zh')}
               </a>
             </article>
           )

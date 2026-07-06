@@ -1,0 +1,54 @@
+# global-data-atlas — Claude 操作規範
+
+## 專案簡介
+全球產業資料地圖(Global Data Atlas):呈現記憶體、功率元件、被動元件三個產業在各國的分布。
+由 power-atlas(Standing07)fork 改造而來,純靜態 SPA:React + Vite + Tailwind + ECharts + 靜態 JSON,無後端。
+
+## 必讀文件
+- `docs/V2-PLAN.md` — v2 進版計畫 + MVP 資料查核結果(2026-07-06,由 Claude 規劃、交 Codex 執行)
+- `docs/HANDOFF-2026-07-06.md` — 交接快照與驗收清單
+- Notion:AI 工作區 > Codex > 專案紀錄 > Global Data Atlas(Codex 維護的修改歷程與資料方法文件)
+
+## 🔴 資料紀律(最高優先)
+
+> MVP 的教訓:一次生成直接入庫 → 死鏈 + 無來源的印象分上了地圖。以下規則不可協商。
+
+1. **禁止無來源數字**:任何市佔 %、產能、排名、分數,必須來自當下真的開啟過的公開網頁。`SourceRef.accessed` = 「我開過這頁」的簽名,不得補填未開過的日期。
+2. **inbox 隔離**:AI 研究產出一律先落 `research/inbox/`,經使用者抽查後才 merge 進 `data-src/`;build 只讀 `data-src/`。
+3. **strength 印象分退場**:不得新增任何無來源的合成分數;過渡期 UI 必須標注「編輯評分」免責。
+4. **不確定就標 `confidence: low` + notes**,禁止推算、內插、多來源平均去補數字。
+5. **schema 以 `docs/V2-PLAN.md` §2.1 為準**,不得自行增改欄位;要偏離先停下來問使用者。
+6. 修改資料後必跑 `npm run validate:data`(之後升級為 `npm run data`);來源連結用 `scripts/link-check.mjs` 檢查。
+
+## 🔴 Git 紀律
+
+- push **只到 `origin`**(forsmileangel/global-data-atlas)。
+- `upstream`(Standing07/power-atlas)**只允許 fetch,禁止 push / PR**——那是原作者的 repo。
+- 部署只到使用者自己的帳號(Zeabur/Vercel),與原作者的 powermap.zeabur.app 無關。
+- 保留 LICENSE 與 About 頁的 MIT / power-atlas 出處註明。
+
+## 常用指令
+```bash
+npm run dev            # 本地預覽
+npm run validate:data  # 資料驗證(現行)
+npm run build          # production build
+npm run lint           # oxlint
+```
+
+## 目錄速覽
+```
+data-src/              # 策展源檔(companies/segments/sentinels + {industry}/shares)——唯一入庫位置
+research/prompts/      # 各產業 research prompt
+research/inbox/        # AI 產出待審區,不進 build
+scripts/               # validate-atlas-data.mjs、link-check.mjs、(規劃中)build-data.mjs
+src/data/atlas.json    # 現行資料本體(v2 換芯對象)
+src/lib/atlas.ts       # 型別與 selector
+public/data/           # world.geo.json + 電力遺留資料(v2 不動,見 V2-PLAN「電力遺產處置」)
+```
+
+## 相關資料夾(repo 外)
+- `D:\My-project\power-atlas-reference` — 原作者 power-atlas 的唯讀參考 clone(可跑起來對照、拷檔案)
+- `D:\My-project\Global Power Atlas` — 殘留空資料夾,可刪
+
+## 驗收習慣
+數字上線前逐欄檢查是否符合常識(DRAM 韓國最大、HBM 近三家壟斷、MLCC 日本最大、台灣有國巨、IGBT 中國 >5%)——**validate 通過 ≠ 數字對**;並隨機抽數筆點開來源 URL 確認內容真的支持該數字。

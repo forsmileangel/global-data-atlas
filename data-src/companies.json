@@ -1,0 +1,317 @@
+{
+  "generated": "2026-07-06",
+  "companies": [
+    {
+      "id": "samsung-electronics",
+      "name": "Samsung Electronics",
+      "hqCountry": "KOR",
+      "industries": [
+        "memory",
+        "passive-components"
+      ],
+      "website": "https://semiconductor.samsung.com/us/dram/"
+    },
+    {
+      "id": "sk-hynix",
+      "name": "SK hynix",
+      "hqCountry": "KOR",
+      "industries": [
+        "memory"
+      ],
+      "website": "https://product.skhynix.com/"
+    },
+    {
+      "id": "micron",
+      "name": "Micron Technology",
+      "hqCountry": "USA",
+      "industries": [
+        "memory"
+      ],
+      "website": "https://www.micron.com/products"
+    },
+    {
+      "id": "kioxia",
+      "name": "Kioxia",
+      "hqCountry": "JPN",
+      "industries": [
+        "memory"
+      ],
+      "aliases": [
+        "Toshiba Memory"
+      ],
+      "website": "https://www.kioxia.com/en-jp/business/memory.html"
+    },
+    {
+      "id": "western-digital",
+      "name": "Western Digital",
+      "hqCountry": "USA",
+      "industries": [
+        "memory"
+      ],
+      "aliases": [
+        "WD"
+      ],
+      "website": "https://www.westerndigital.com/company/newsroom/press-releases/2025",
+      "notes": "Flash / NAND business separated into SanDisk in 2025; keep only as storage context."
+    },
+    {
+      "id": "ymtc",
+      "name": "YMTC",
+      "hqCountry": "CHN",
+      "industries": [
+        "memory"
+      ],
+      "website": "https://www.ymtc.com/en/"
+    },
+    {
+      "id": "nanya",
+      "name": "Nanya Technology",
+      "hqCountry": "TWN",
+      "industries": [
+        "memory"
+      ],
+      "website": "https://www.nanya.com/en/Product"
+    },
+    {
+      "id": "winbond",
+      "name": "Winbond",
+      "hqCountry": "TWN",
+      "industries": [
+        "memory"
+      ],
+      "website": "https://www.winbond.com/hq/product/"
+    },
+    {
+      "id": "infineon",
+      "name": "Infineon Technologies",
+      "hqCountry": "DEU",
+      "industries": [
+        "power-semiconductors"
+      ],
+      "website": "https://www.infineon.com/cms/en/product/power/"
+    },
+    {
+      "id": "stmicroelectronics",
+      "name": "STMicroelectronics",
+      "hqCountry": "CHE",
+      "industries": [
+        "power-semiconductors"
+      ],
+      "aliases": [
+        "ST",
+        "STMicro"
+      ],
+      "website": "https://www.st.com/en/power-management.html"
+    },
+    {
+      "id": "onsemi",
+      "name": "onsemi",
+      "hqCountry": "USA",
+      "industries": [
+        "power-semiconductors"
+      ],
+      "website": "https://www.onsemi.com/solutions/power-management"
+    },
+    {
+      "id": "wolfspeed",
+      "name": "Wolfspeed",
+      "hqCountry": "USA",
+      "industries": [
+        "power-semiconductors"
+      ],
+      "website": "https://www.wolfspeed.com/products/power/"
+    },
+    {
+      "id": "rohm",
+      "name": "ROHM",
+      "hqCountry": "JPN",
+      "industries": [
+        "power-semiconductors"
+      ],
+      "website": "https://www.rohm.com/products/sic-power-devices"
+    },
+    {
+      "id": "mitsubishi-electric",
+      "name": "Mitsubishi Electric",
+      "hqCountry": "JPN",
+      "industries": [
+        "power-semiconductors"
+      ],
+      "website": "https://www.mitsubishielectric.com/semiconductors/"
+    },
+    {
+      "id": "fuji-electric",
+      "name": "Fuji Electric",
+      "hqCountry": "JPN",
+      "industries": [
+        "power-semiconductors"
+      ],
+      "website": "https://www.fujielectric.com/products/semiconductor/"
+    },
+    {
+      "id": "toshiba-devices",
+      "name": "Toshiba Electronic Devices",
+      "hqCountry": "JPN",
+      "industries": [
+        "power-semiconductors"
+      ],
+      "aliases": [
+        "Toshiba Electronic Devices & Storage"
+      ],
+      "website": "https://toshiba.semicon-storage.com/"
+    },
+    {
+      "id": "bosch",
+      "name": "Bosch Semiconductors",
+      "hqCountry": "DEU",
+      "industries": [
+        "power-semiconductors"
+      ],
+      "website": "https://www.bosch-semiconductors.com/"
+    },
+    {
+      "id": "murata",
+      "name": "Murata",
+      "hqCountry": "JPN",
+      "industries": [
+        "passive-components"
+      ],
+      "website": "https://www.murata.com/en-us/products/capacitor/mlcc"
+    },
+    {
+      "id": "tdk",
+      "name": "TDK",
+      "hqCountry": "JPN",
+      "industries": [
+        "passive-components"
+      ],
+      "website": "https://www.tdk-electronics.tdk.com/en/530498/products/product-catalog"
+    },
+    {
+      "id": "taiyo-yuden",
+      "name": "Taiyo Yuden",
+      "hqCountry": "JPN",
+      "industries": [
+        "passive-components"
+      ],
+      "website": "https://www.yuden.co.jp/ut/product/category/capacitor/"
+    },
+    {
+      "id": "samsung-electro-mechanics",
+      "name": "Samsung Electro-Mechanics",
+      "hqCountry": "KOR",
+      "industries": [
+        "passive-components"
+      ],
+      "website": "https://www.samsungsem.com/global/product/passive-component/mlcc.do"
+    },
+    {
+      "id": "yageo",
+      "name": "Yageo",
+      "hqCountry": "TWN",
+      "industries": [
+        "passive-components"
+      ],
+      "aliases": [
+        "KEMET"
+      ],
+      "website": "https://yageogroup.com/en/product"
+    },
+    {
+      "id": "walsin",
+      "name": "Walsin Technology",
+      "hqCountry": "TWN",
+      "industries": [
+        "passive-components"
+      ],
+      "website": "https://www.passivecomponent.com/product-chart/"
+    },
+    {
+      "id": "vishay",
+      "name": "Vishay",
+      "hqCountry": "USA",
+      "industries": [
+        "passive-components",
+        "power-semiconductors"
+      ],
+      "website": "https://www.vishay.com/en/"
+    },
+    {
+      "id": "kyocera-avx",
+      "name": "KYOCERA AVX",
+      "hqCountry": "JPN",
+      "industries": [
+        "passive-components"
+      ],
+      "website": "https://www.kyocera-avx.com/products/"
+    },
+    {
+      "id": "panasonic-industry",
+      "name": "Panasonic Industry",
+      "hqCountry": "JPN",
+      "industries": [
+        "passive-components"
+      ],
+      "website": "https://industrial.panasonic.com/ww/products"
+    },
+    {
+      "id": "littelfuse",
+      "name": "Littelfuse",
+      "hqCountry": "USA",
+      "industries": [
+        "passive-components",
+        "power-semiconductors"
+      ],
+      "website": "https://www.littelfuse.com/products.aspx"
+    },
+    {
+      "id": "sandisk",
+      "name": "SanDisk",
+      "hqCountry": "USA",
+      "industries": [
+        "memory"
+      ],
+      "aliases": [
+        "Western Digital Flash business"
+      ],
+      "website": "https://www.sandisk.com/company/about-us",
+      "notes": "Added to replace Western Digital as the active flash-memory context after the 2025 separation."
+    },
+    {
+      "id": "cxmt",
+      "name": "CXMT",
+      "hqCountry": "CHN",
+      "industries": [
+        "memory"
+      ],
+      "website": "https://www.cxmt.com/en/"
+    },
+    {
+      "id": "nexperia",
+      "name": "Nexperia",
+      "hqCountry": "NLD",
+      "industries": [
+        "power-semiconductors"
+      ],
+      "website": "https://www.nexperia.com/products"
+    },
+    {
+      "id": "silan-microelectronics",
+      "name": "Silan Microelectronics",
+      "hqCountry": "CHN",
+      "industries": [
+        "power-semiconductors"
+      ],
+      "website": "https://www.silan.com.cn/en/"
+    },
+    {
+      "id": "star-power",
+      "name": "StarPower Semiconductor",
+      "hqCountry": "CHN",
+      "industries": [
+        "power-semiconductors"
+      ],
+      "website": "https://www.star-power.com/en"
+    }
+  ]
+}

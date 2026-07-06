@@ -1,0 +1,20 @@
+{
+  "generated": "2026-07-06",
+  "status": "planned",
+  "note": "Advisory guardrails for v2 shareByHQ data. These are not enforced until share tables exist.",
+  "rules": [
+    { "id": "dram-kor-range", "segment": "dram", "country": "KOR", "min": 55, "max": 85 },
+    { "id": "dram-usa-range", "segment": "dram", "country": "USA", "min": 15, "max": 35 },
+    { "id": "dram-chn-positive", "segment": "dram", "country": "CHN", "min": 0.1 },
+    { "id": "nand-kor-range", "segment": "nand", "country": "KOR", "min": 30, "max": 60 },
+    { "id": "hbm-kor-range", "segment": "hbm", "country": "KOR", "min": 70, "max": 100 },
+    { "id": "mlcc-jpn-range", "segment": "mlcc", "country": "JPN", "min": 40, "max": 70 },
+    { "id": "mlcc-twn-range", "segment": "mlcc", "country": "TWN", "min": 5, "max": 25 },
+    { "id": "chip-r-twn-range", "segment": "chip-r", "country": "TWN", "min": 30, "max": 70 },
+    { "id": "power-deu-range", "industry": "power-semiconductors", "country": "DEU", "min": 12, "max": 30 },
+    { "id": "igbt-chn-positive", "segment": "igbt-mosfet", "country": "CHN", "min": 5 },
+    { "id": "country-coverage", "scope": "industry", "minCountries": 6 },
+    { "id": "passive-must-include-murata", "companyId": "murata" },
+    { "id": "memory-must-include-cxmt", "companyId": "cxmt" }
+  ]
+}

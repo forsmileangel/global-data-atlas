@@ -1,0 +1,20 @@
+{
+  "industry": "memory",
+  "segment": "dram",
+  "basis": "revenue",
+  "asOf": "YYYYQn",
+  "entries": [],
+  "othersPct": 100,
+  "sources": [
+    {
+      "url": "https://example.com/source",
+      "publisher": "Publisher",
+      "title": "Public source title",
+      "date": "YYYY-MM-DD",
+      "kind": "research",
+      "accessed": "YYYY-MM-DD"
+    }
+  ],
+  "confidence": "low",
+  "notes": "Example only. Do not use in build."
+}

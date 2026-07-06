@@ -38,6 +38,9 @@ export default function Country() {
           </div>
         </div>
         <p className="mt-4 max-w-3xl text-sm leading-7 text-stone-600">{pick('zh', country.headline)}</p>
+        <p className="mt-4 max-w-3xl rounded-xl border border-amber-200 bg-amber-50 px-3 py-2 text-xs leading-5 text-amber-900">
+          注意：下方分數是 MVP 編輯評分，僅用於探索與排序；它不是市佔率、產能或營收占比。
+        </p>
       </header>
 
       <section className="grid gap-6 lg:grid-cols-[0.85fr_1.15fr]">
@@ -54,7 +57,7 @@ export default function Country() {
                 >
                   <div className="flex items-center justify-between gap-3">
                     <h3 className="font-bold text-stone-950">{pick('zh', industry.name)}</h3>
-                    <span className="text-xs font-bold text-brand-700">{country.strength[industry.id]}</span>
+                    <span className="text-xs font-bold text-brand-700">編輯評分 {country.strength[industry.id]}</span>
                   </div>
                   <div className="mt-2 h-2 overflow-hidden rounded-full bg-stone-100">
                     <div className="h-full rounded-full bg-brand-500" style={{ width: `${country.strength[industry.id]}%` }} />
@@ -115,7 +118,7 @@ export default function Country() {
           className="mt-4 block rounded-xl border border-stone-100 p-4 text-sm transition hover:border-brand-200 hover:bg-stone-50"
         >
           <span className="font-semibold text-stone-900">{country.source.label}</span>
-          <span className="ml-2 text-xs text-stone-400">{country.source.year}</span>
+          <span className="ml-2 text-xs text-stone-400">{country.source.year} · accessed {country.source.accessed}</span>
           <span className="ml-2 rounded-full bg-brand-50 px-2 py-0.5 text-xs font-semibold text-brand-700">
             可信度 {confidenceLabel(country.source.confidence, 'zh')}
           </span>

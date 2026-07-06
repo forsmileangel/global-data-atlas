@@ -1,0 +1,29 @@
+{
+  "generated": "2026-07-06",
+  "industries": [
+    {
+      "id": "memory",
+      "segments": [
+        { "id": "dram", "label": "DRAM", "basis": "revenue" },
+        { "id": "nand", "label": "NAND Flash", "basis": "revenue" },
+        { "id": "hbm", "label": "HBM", "basis": "revenue" }
+      ]
+    },
+    {
+      "id": "power-semiconductors",
+      "segments": [
+        { "id": "igbt-mosfet", "label": "IGBT / MOSFET", "basis": "revenue" },
+        { "id": "sic", "label": "SiC", "basis": "revenue" },
+        { "id": "gan", "label": "GaN", "basis": "revenue" }
+      ]
+    },
+    {
+      "id": "passive-components",
+      "segments": [
+        { "id": "mlcc", "label": "MLCC", "basis": "revenue" },
+        { "id": "chip-r", "label": "Chip Resistors", "basis": "revenue" },
+        { "id": "inductor", "label": "Inductors", "basis": "revenue" }
+      ]
+    }
+  ]
+}

@@ -55,7 +55,7 @@ export default function IndustryMap({ industryId, className = '' }: Props) {
           const iso3 = String(item.name ?? '')
           const country = countryByIso3(iso3)
           if (!country || !industry) return iso3
-          return `${pick('zh', country.name)}<br/>${pick('zh', industry.name)}：${country.strength[industryId]}`
+          return `${pick('zh', country.name)}<br/>${pick('zh', industry.name)}編輯評分：${country.strength[industryId]}<br/>此分數尚非市佔或產能資料`
         },
       },
       visualMap: {
@@ -112,13 +112,18 @@ export default function IndustryMap({ industryId, className = '' }: Props) {
   }
 
   return (
-    <EChart
-      option={option}
-      className={`min-h-80 w-full ${className}`}
-      onClick={(params) => {
-        const iso3 = String(params.name ?? '')
-        if (countryByIso3(iso3)) navigate(`/country/${iso3}`)
-      }}
-    />
+    <div className={`relative min-h-80 w-full ${className}`}>
+      <EChart
+        option={option}
+        className="h-full min-h-80 w-full"
+        onClick={(params) => {
+          const iso3 = String(params.name ?? '')
+          if (countryByIso3(iso3)) navigate(`/country/${iso3}`)
+        }}
+      />
+      <div className="pointer-events-none absolute left-3 right-3 top-3 rounded-xl border border-amber-200 bg-amber-50/95 px-3 py-2 text-xs leading-5 text-amber-900 shadow-sm">
+        目前地圖顏色為 MVP 編輯評分，僅用於排序與探索；v2 將改為可溯源的 segment 市佔或產能資料。
+      </div>
+    </div>
   )
 }

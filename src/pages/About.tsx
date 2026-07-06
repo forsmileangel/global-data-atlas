@@ -24,6 +24,9 @@ export default function About() {
           <Policy title="年份要明確" body="同一家公司會因產線、投資與併購改變角色，年份是資料可信度的一部分。" />
           <Policy title="先靜態再擴充" body="MVP 使用 JSON，等欄位穩定後再評估資料庫、爬蟲或後台流程。" />
         </div>
+        <p className="mt-4 rounded-2xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm leading-6 text-amber-900">
+          目前地圖上的 0-100 數字是編輯評分，只能代表 MVP 階段對「相對重要性」的初步整理，不能當作市佔率、產能、營收占比或投資判斷依據。v2 資料換芯會改成由 company-level share table 推導的 segment 國家占比。
+        </p>
       </section>
 
       <section>
@@ -61,7 +64,7 @@ export default function About() {
             >
               <span className="block font-semibold text-stone-900">{source.label}</span>
               <span className="mt-1 block text-xs text-stone-500">
-                {source.year} · 可信度 {confidenceLabel(source.confidence, 'zh')}
+                {source.year} · accessed {source.accessed} · 可信度 {confidenceLabel(source.confidence, 'zh')}
               </span>
             </a>
           ))}

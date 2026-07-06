@@ -14,6 +14,7 @@ export interface Source {
   url: string
   year: number
   confidence: Confidence
+  accessed: string
 }
 
 export interface Industry {

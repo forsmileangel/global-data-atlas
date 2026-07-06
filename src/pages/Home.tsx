@@ -98,7 +98,7 @@ export default function Home() {
           <div className="flex flex-wrap items-end justify-between gap-3">
             <div>
               <h2 className="text-xl font-bold text-stone-950">{pick('zh', currentIndustry.name)}重點國家</h2>
-              <p className="mt-1 text-sm text-stone-500">依人工整理的產業強度排序，數值代表相對重要性。</p>
+              <p className="mt-1 text-sm text-stone-500">依 MVP 編輯評分排序；數值尚非市佔、產能或營收占比。</p>
             </div>
             <Link to="/industries" className="text-sm font-semibold text-brand-700 hover:underline">
               看全部國家
