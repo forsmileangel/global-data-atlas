@@ -1,62 +1,110 @@
-import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { useLang } from '../i18n'
-import { loadIndex } from '../lib/data'
-import type { CountryIndexEntry } from '../lib/types'
-import CountrySelect from '../components/CountrySelect'
-import SearchBox from '../components/SearchBox'
 import Flag from '../components/Flag'
-import { PRIORITY_COUNTRIES } from '../data/priority-countries'
-import { fmt } from '../lib/energy'
+import {
+  atlas,
+  companiesForIndustry,
+  countriesForIndustry,
+  pick,
+  type IndustryId,
+} from '../lib/atlas'
 
-/** 國家深度解析入口：下拉自選任何國家＋主要大國一鍵進入 */
+const industryIds = atlas.industries.map((industry) => industry.id)
+
 export default function Explore() {
-  const { t, countryName } = useLang()
-  const [countries, setCountries] = useState<CountryIndexEntry[]>([])
-
-  useEffect(() => {
-    loadIndex().then((idx) => setCountries(idx.countries))
-  }, [])
-
-  const priority = useMemo(() => {
-    const byIso = new Map(countries.map((c) => [c.iso3, c]))
-    return PRIORITY_COUNTRIES.map((iso) => byIso.get(iso)).filter(Boolean) as CountryIndexEntry[]
-  }, [countries])
+  const countries = [...atlas.countries].sort((a, b) => {
+    const scoreA = industryIds.reduce((sum, industryId) => sum + a.strength[industryId], 0)
+    const scoreB = industryIds.reduce((sum, industryId) => sum + b.strength[industryId], 0)
+    return scoreB - scoreA
+  })
 
   return (
-    <div className="space-y-10 pt-10">
-      <header className="text-center">
-        <h1 className="text-2xl font-bold text-stone-900 sm:text-4xl">{t('explore_title')}</h1>
-        <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-stone-500">{t('explore_subtitle')}</p>
-        <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
-          <CountrySelect />
-          <SearchBox />
-        </div>
+    <div className="space-y-10 pt-8">
+      <header className="max-w-3xl">
+        <h1 className="text-3xl font-bold text-stone-950">產業</h1>
+        <p className="mt-3 text-sm leading-7 text-stone-600">
+          第一版先聚焦三個半導體供應鏈相關產業。每個產業頁會列出重點國家、代表公司、資料來源與可信度。
+        </p>
       </header>
 
-      <section>
-        <h2 className="text-xl font-bold text-stone-900">{t('priority_title')}</h2>
-        <p className="mt-1 text-sm text-stone-500">{t('priority_subtitle')}</p>
-        <div className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3 md:grid-cols-5">
-          {priority.map((c) => (
-            <Link
-              key={c.iso3}
-              to={c.iso3 === 'TWN' ? '/taiwan' : `/country/${c.iso3}`}
-              className="group flex items-center gap-2.5 rounded-2xl border border-stone-200 bg-white px-3 py-2.5 shadow-sm transition hover:-translate-y-0.5 hover:border-brand-500 hover:shadow"
-            >
-              <Flag iso2={c.iso2} className="text-lg" />
-              <div className="min-w-0">
-                <div className="truncate text-sm font-medium text-stone-800 group-hover:text-brand-700">
-                  {countryName(c.iso2, c.name)}
-                </div>
-                <div className="text-[11px] text-stone-400">
-                  {t('metric_lowCarbon')} {fmt(c.shares.lowCarbon)}%
-                </div>
-              </div>
-            </Link>
-          ))}
+      <section className="grid gap-4 lg:grid-cols-3">
+        {atlas.industries.map((industry) => (
+          <IndustryCard key={industry.id} industryId={industry.id} />
+        ))}
+      </section>
+
+      <section className="rounded-2xl border border-stone-200 bg-white p-5 shadow-sm">
+        <div className="flex flex-wrap items-end justify-between gap-3">
+          <div>
+            <h2 className="text-xl font-bold text-stone-950">重點國家總覽</h2>
+            <p className="mt-1 text-sm text-stone-500">國家角色以人工整理來源建立，可作為後續擴充資料庫的種子資料。</p>
+          </div>
+          <Link to="/companies" className="text-sm font-semibold text-brand-700 hover:underline">
+            查看公司目錄
+          </Link>
+        </div>
+        <div className="mt-4 overflow-x-auto">
+          <table className="w-full min-w-[760px] text-left text-sm">
+            <thead className="border-b border-stone-200 text-xs uppercase text-stone-400">
+              <tr>
+                <th className="py-3 pr-4">國家</th>
+                {atlas.industries.map((industry) => (
+                  <th key={industry.id} className="px-3 py-3">{pick('zh', industry.name)}</th>
+                ))}
+                <th className="py-3 pl-3">角色摘要</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-stone-100">
+              {countries.map((country) => (
+                <tr key={country.iso3} className="hover:bg-stone-50">
+                  <td className="py-3 pr-4">
+                    <Link to={`/country/${country.iso3}`} className="flex items-center gap-2 font-semibold text-stone-900 hover:text-brand-700">
+                      <Flag iso2={country.iso2} />
+                      {pick('zh', country.name)}
+                    </Link>
+                  </td>
+                  {atlas.industries.map((industry) => (
+                    <td key={industry.id} className="px-3 py-3">
+                      <Strength value={country.strength[industry.id]} />
+                    </td>
+                  ))}
+                  <td className="max-w-md py-3 pl-3 text-stone-600">{pick('zh', country.headline)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </div>
       </section>
+    </div>
+  )
+}
+
+function IndustryCard({ industryId }: { industryId: IndustryId }) {
+  const industry = atlas.industries.find((item) => item.id === industryId)!
+  const countries = countriesForIndustry(industryId)
+  const companies = companiesForIndustry(industryId)
+
+  return (
+    <Link
+      to={`/industry/${industry.id}`}
+      className="rounded-2xl border border-stone-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-brand-500 hover:shadow-md"
+    >
+      <h2 className="text-lg font-bold text-stone-950">{pick('zh', industry.name)}</h2>
+      <p className="mt-2 text-sm leading-6 text-stone-600">{pick('zh', industry.summary)}</p>
+      <div className="mt-4 flex flex-wrap gap-2 text-xs font-semibold">
+        <span className="rounded-full bg-stone-100 px-2.5 py-1 text-stone-600">{countries.length} 國家</span>
+        <span className="rounded-full bg-brand-50 px-2.5 py-1 text-brand-700">{companies.length} 公司</span>
+      </div>
+    </Link>
+  )
+}
+
+function Strength({ value }: { value: number }) {
+  return (
+    <div className="flex items-center gap-2">
+      <div className="h-2 w-20 overflow-hidden rounded-full bg-stone-100">
+        <div className="h-full rounded-full bg-brand-500" style={{ width: `${value}%` }} />
+      </div>
+      <span className="w-7 text-xs font-bold text-stone-700">{value}</span>
     </div>
   )
 }

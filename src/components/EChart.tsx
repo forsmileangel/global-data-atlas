@@ -8,35 +8,38 @@ interface Props {
   onReady?: (chart: echarts.ECharts) => void
 }
 
-/** 通用 ECharts 包裝：自動掛載、更新與隨視窗縮放 */
 export default function EChart({ option, className, onClick, onReady }: Props) {
   const ref = useRef<HTMLDivElement>(null)
   const chartRef = useRef<echarts.ECharts | null>(null)
   const onClickRef = useRef(onClick)
+  const onReadyRef = useRef(onReady)
+
   onClickRef.current = onClick
+  onReadyRef.current = onReady
 
   useEffect(() => {
-    if (!ref.current) return
+    if (!ref.current) return undefined
+
     const chart = echarts.init(ref.current)
     chartRef.current = chart
     chart.on('click', (params) => onClickRef.current?.(params))
     const resize = () => chart.resize()
+
     window.addEventListener('resize', resize)
-    onReady?.(chart)
+    onReadyRef.current?.(chart)
+
     return () => {
       window.removeEventListener('resize', resize)
       chart.dispose()
       chartRef.current = null
     }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
   useEffect(() => {
-    // try/catch：圖表設定異常時只記錄錯誤，不讓整頁崩潰
     try {
-      chartRef.current?.setOption(option, { notMerge: false })
-    } catch (err) {
-      console.error('EChart setOption failed:', err)
+      chartRef.current?.setOption(option, { notMerge: true })
+    } catch (error) {
+      console.error('EChart setOption failed:', error)
     }
   }, [option])
 

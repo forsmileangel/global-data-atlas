@@ -1,14 +1,14 @@
 {
-  "name": "power-atlas",
+  "name": "global-data-atlas",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "npm run validate:data && tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview",
-    "data": "node scripts/build-data.mjs"
+    "validate:data": "node scripts/validate-atlas-data.mjs"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.2",
