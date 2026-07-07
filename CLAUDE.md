@@ -35,8 +35,16 @@
 
 - push **只到 `origin`**(forsmileangel/global-data-atlas)。
 - `upstream`(Standing07/power-atlas)**只允許 fetch,禁止 push / PR**——那是原作者的 repo。
-- 部署只到使用者自己的帳號(Zeabur/Vercel),與原作者的 powermap.zeabur.app 無關。
+- 部署只到使用者自己的 Cloudflare 帳號(Pages,低調部署;runbook 見 `docs/DEPLOY-CF-PAGES.md`),與原作者的 powermap.zeabur.app 無關。
 - 保留 LICENSE 與 About 頁的 MIT / power-atlas 出處註明。
+
+## 🔴 部署紀律(低調公開)
+
+- **部署網址不得寫進 repo 任何檔案**(HANDOFF/README/註解都不行;記 Notion 私人頁)。commit 前可 `grep -rn "pages.dev"` 自查只有佔位符。
+- 三層防索引不得移除:`public/robots.txt`、index.html 的 meta robots、`public/_headers` 的 X-Robots-Tag。
+- **不得新增** `public/_redirects` 或頂層 404.html(會破壞 CF Pages 的自動 SPA 模式)。
+- 本站永遠不加 Pages Functions(會與同帳號 Portfolio Tracker 的 Worker 共用請求配額)。
+- 不綁自訂網域、不裝 analytics、無 sitemap/og image——低調是刻意設計。
 
 ## 常用指令
 ```bash
