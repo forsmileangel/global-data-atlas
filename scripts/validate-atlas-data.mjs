@@ -83,7 +83,19 @@ for (const [index, country] of (data.countries ?? []).entries()) {
   const path = `countries[${index}]`
   if (!/^[A-Z]{3}$/.test(country.iso3 ?? '')) fail(`${path}.iso3 must be ISO-3`)
   if (!/^[A-Z]{2}$/.test(country.iso2 ?? '')) fail(`${path}.iso2 must be ISO-2`)
-  if (country.iso3 && !geoIso3.has(country.iso3)) fail(`${path}.iso3 is not present in world.geo.json`)
+  if (country.iso3) {
+    const inGeo = geoIso3.has(country.iso3)
+    const mapRendered = country.mapRendered
+    if (mapRendered !== undefined && mapRendered !== false) {
+      fail(`${path}.mapRendered may only be false (omit it for renderable countries)`)
+    } else if (!inGeo && mapRendered !== false) {
+      fail(`${path}.iso3 is not present in world.geo.json (add "mapRendered": false if intentional)`)
+    } else if (inGeo && mapRendered === false) {
+      fail(`${path}.mapRendered is false but ${country.iso3} exists in world.geo.json — remove the flag`)
+    } else if (!inGeo && mapRendered === false) {
+      warn(`${country.iso3} will not render on the map (mapRendered: false); shown in lists only`)
+    }
+  }
   if (countryIds.has(country.iso3)) fail(`${path}.iso3 is duplicated`)
   countryIds.add(country.iso3)
   checkLocalized(country.name, `${path}.name`)

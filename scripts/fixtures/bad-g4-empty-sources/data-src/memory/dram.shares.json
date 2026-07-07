@@ -1,0 +1,16 @@
+{
+  "industry": "memory",
+  "segment": "dram",
+  "basis": "revenue",
+  "asOf": "2026Q1",
+  "entries": [
+    { "companyId": "samsung-mini", "pct": 40 },
+    { "companyId": "skhynix-mini", "pct": 25 },
+    { "companyId": "micron-mini", "pct": 20 },
+    { "companyId": "cxmt-mini", "pct": 10 }
+  ],
+  "othersPct": 5,
+  "sources": [],
+  "confidence": "high",
+  "notes": "bad-g4-empty-sources: sources array is empty."
+}

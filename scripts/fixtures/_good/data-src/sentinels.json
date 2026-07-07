@@ -1,0 +1,13 @@
+{
+  "generated": "2026-01-01",
+  "status": "active",
+  "note": "Synthetic fixture sentinels covering all 5 rule shapes.",
+  "rules": [
+    { "id": "dram-kor-range", "segment": "dram", "country": "KOR", "min": 50, "max": 90 },
+    { "id": "memory-usa-range", "industry": "memory", "country": "USA", "min": 10, "max": 40 },
+    { "id": "dram-kor-usa-minsum", "segment": "dram", "countries": ["KOR", "USA"], "minSum": 80 },
+    { "id": "coverage-check", "scope": "industry", "minCountries": 2 },
+    { "id": "must-include-murata", "companyId": "murata-mini" },
+    { "id": "must-include-cxmt", "companyId": "cxmt-mini" }
+  ]
+}

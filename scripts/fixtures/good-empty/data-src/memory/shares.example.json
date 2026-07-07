@@ -1,0 +1,11 @@
+{
+  "industry": "memory",
+  "segment": "dram",
+  "basis": "revenue",
+  "asOf": "YYYYQn",
+  "entries": [],
+  "othersPct": 100,
+  "sources": [],
+  "confidence": "low",
+  "notes": "Example only. Do not use in build."
+}

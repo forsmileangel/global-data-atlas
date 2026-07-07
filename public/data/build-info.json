@@ -1,0 +1,31 @@
+{
+  "generated": "2026-07-07",
+  "strict": false,
+  "allowShrink": false,
+  "counts": {
+    "industries": 3,
+    "tablesLoaded": 0,
+    "segmentsBuilt": 0,
+    "companiesReferenced": 0,
+    "countries": 0
+  },
+  "perIndustry": {},
+  "missingSegments": [
+    "chip-r",
+    "dram",
+    "gan",
+    "hbm",
+    "igbt-mosfet",
+    "inductor",
+    "mlcc",
+    "nand",
+    "sic"
+  ],
+  "unrenderedCountries": [],
+  "skippedIndustries": [
+    "memory",
+    "passive-components",
+    "power-semiconductors"
+  ],
+  "warnings": []
+}

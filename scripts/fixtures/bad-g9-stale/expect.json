@@ -1,0 +1,6 @@
+{
+  "runs": [
+    { "args": [], "exitCode": 0, "stderrIncludes": ["[G9]"] },
+    { "args": ["--strict"], "exitCode": 1, "stderrIncludes": ["[G9]"] }
+  ]
+}

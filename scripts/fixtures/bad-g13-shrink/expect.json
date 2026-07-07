@@ -1,0 +1,8 @@
+{
+  "runs": [
+    { "args": [], "exitCode": 1, "stderrIncludes": ["[G13]", "nand"] }
+  ],
+  "unchangedFiles": {
+    "memory/countries.json": "prev-out/memory/countries.json"
+  }
+}

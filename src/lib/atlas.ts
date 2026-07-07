@@ -39,6 +39,8 @@ export interface Country {
   headline: LocalizedText
   roles: CountryRole[]
   source: Source
+  /** Only ever `false` — omit entirely for countries that render on the map. */
+  mapRendered?: false
 }
 
 export interface Company {

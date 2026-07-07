@@ -1,0 +1,12 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    { "type": "Feature", "properties": { "iso3": "KOR", "name": "Korea" }, "geometry": { "type": "Polygon", "coordinates": [] } },
+    { "type": "Feature", "properties": { "iso3": "USA", "name": "United States" }, "geometry": { "type": "Polygon", "coordinates": [] } },
+    { "type": "Feature", "properties": { "iso3": "JPN", "name": "Japan" }, "geometry": { "type": "Polygon", "coordinates": [] } },
+    { "type": "Feature", "properties": { "iso3": "TWN", "name": "Taiwan" }, "geometry": { "type": "Polygon", "coordinates": [] } },
+    { "type": "Feature", "properties": { "iso3": "CHN", "name": "China" }, "geometry": { "type": "Polygon", "coordinates": [] } },
+    { "type": "Feature", "properties": { "iso3": "CHE", "name": "Switzerland" }, "geometry": { "type": "Polygon", "coordinates": [] } },
+    { "type": "Feature", "properties": { "iso3": "DEU", "name": "Germany" }, "geometry": { "type": "Polygon", "coordinates": [] } }
+  ]
+}

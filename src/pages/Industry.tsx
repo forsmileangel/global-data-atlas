@@ -69,7 +69,10 @@ export default function Industry() {
                 <div className="flex items-center gap-2">
                   <Flag iso2={country.iso2} />
                   <span className="font-semibold text-stone-950">{pick('zh', country.name)}</span>
-                    <span className="ml-auto text-xs font-bold text-brand-700">編輯評分 {country.strength[industry.id]}</span>
+                  {country.mapRendered === false && (
+                    <span className="rounded-full bg-stone-100 px-2 py-0.5 text-[10px] font-semibold text-stone-500">未顯示於地圖</span>
+                  )}
+                  <span className="ml-auto text-xs font-bold text-brand-700">編輯評分 {country.strength[industry.id]}</span>
                 </div>
                 <div className="mt-2 h-2 overflow-hidden rounded-full bg-stone-100">
                   <div className="h-full rounded-full bg-brand-500" style={{ width: `${country.strength[industry.id]}%` }} />

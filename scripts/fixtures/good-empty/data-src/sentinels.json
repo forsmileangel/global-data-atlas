@@ -1,0 +1,8 @@
+{
+  "generated": "2026-01-01",
+  "status": "planned",
+  "note": "No share tables yet; all rules should be skipped (targets not built).",
+  "rules": [
+    { "id": "dram-kor-range", "segment": "dram", "country": "KOR", "min": 50, "max": 90 }
+  ]
+}

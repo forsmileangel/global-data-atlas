@@ -1,0 +1,5 @@
+{
+  "runs": [
+    { "args": [], "exitCode": 1, "stderrIncludes": ["[G1]"] }
+  ]
+}

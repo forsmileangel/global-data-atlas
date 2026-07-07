@@ -1,0 +1,23 @@
+{
+  "industry": "memory",
+  "segment": "dram",
+  "basis": "revenue",
+  "asOf": "2026Q1",
+  "entries": [
+    { "companyId": "samsung-mini", "pct": 50 },
+    { "companyId": "skhynix-mini", "pct": 30 },
+    { "companyId": "micron-mini", "pct": 25 },
+    { "companyId": "cxmt-mini", "pct": 3 }
+  ],
+  "othersPct": 0,
+  "sources": [
+    {
+      "url": "https://example.com/fixtures/dram-report",
+      "publisher": "Fixture Research Co",
+      "kind": "research",
+      "accessed": "2026-04-02"
+    }
+  ],
+  "confidence": "high",
+  "notes": "bad-g6-sum-high: entries + othersPct sum to 108 (above 103)."
+}

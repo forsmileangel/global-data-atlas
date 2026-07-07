@@ -1,0 +1,12 @@
+{
+  "generated": "2026-01-01",
+  "companies": [
+    { "id": "samsung-mini", "name": "Samsung Mini", "hqCountry": "KOR", "industries": ["memory"] },
+    { "id": "skhynix-mini", "name": "SK Hynix Mini", "hqCountry": "KOR", "industries": ["memory"] },
+    { "id": "micron-mini", "name": "Micron Mini", "hqCountry": "USA", "industries": ["memory"] },
+    { "id": "cxmt-mini", "name": "CXMT Mini", "hqCountry": "CHN", "industries": ["memory"] },
+    { "id": "murata-mini", "name": "Murata Mini", "hqCountry": "JPN", "industries": ["passive-components"] },
+    { "id": "yageo-mini", "name": "Yageo Mini", "hqCountry": "TWN", "industries": ["passive-components"] },
+    { "id": "kyocera-mini", "name": "Kyocera Mini", "hqCountry": "JPN", "industries": ["passive-components"] }
+  ]
+}

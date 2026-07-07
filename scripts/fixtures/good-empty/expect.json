@@ -1,0 +1,10 @@
+{
+  "runs": [
+    {
+      "args": [],
+      "exitCode": 0,
+      "stdoutIncludes": ["0 industries built", "skipped"],
+      "noIndustryDirs": ["memory", "passive-components"]
+    }
+  ]
+}

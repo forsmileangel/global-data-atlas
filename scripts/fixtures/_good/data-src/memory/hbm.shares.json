@@ -1,0 +1,22 @@
+{
+  "industry": "memory",
+  "segment": "hbm",
+  "basis": "revenue",
+  "asOf": "2026Q1",
+  "entries": [
+    { "companyId": "skhynix-mini", "pct": 50 },
+    { "companyId": "samsung-mini", "pct": 30 },
+    { "companyId": "micron-mini", "pct": 15 }
+  ],
+  "othersPct": 5,
+  "sources": [
+    {
+      "url": "https://example.com/fixtures/hbm-report",
+      "publisher": "Fixture Research Co",
+      "kind": "research",
+      "accessed": "2026-04-02"
+    }
+  ],
+  "confidence": "medium",
+  "notes": "Synthetic fixture data, not real market data."
+}

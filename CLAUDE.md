@@ -6,8 +6,15 @@
 
 ## 必讀文件
 - `docs/V2-PLAN.md` — v2 進版計畫 + MVP 資料查核結果(2026-07-06,由 Claude 規劃、交 Codex 執行)
+- `docs/V2.1-PLAN.md` — v2.1 工程先行輪:review 修正 + build 管線落地(2026-07-07,由 Claude 規劃)
+- `docs/V2.2-PLAN.md` — v2.2 資料換芯垂直切片 + 低調上線輪(2026-07-07,由 Claude 規劃;前提是 v2.1 完成)
 - `docs/HANDOFF-2026-07-06.md` — 交接快照與驗收清單
 - Notion:AI 工作區 > Codex > 專案紀錄 > Global Data Atlas(Codex 維護的修改歷程與資料方法文件)
+
+## Plan 交接慣例
+- 規劃 session(高階模型)擬定的進版計畫,經使用者核准後**必須落檔到 `docs/`**(如 V2-PLAN.md、V2.1-PLAN.md),並加進上方必讀文件清單——執行者一律讀 repo 內的 plan 檔,不依賴規劃時的對話內容。
+- 執行 session 的交接指令固定形式:「依照 docs/<PLAN 檔名> 執行,完成後跑計畫驗收表自驗並回報」。
+- 每輪執行完由規劃方(或使用者指定的 reviewer)依 plan 驗收表 review 後才算收尾。
 
 ## 🔴 資料紀律(最高優先)
 

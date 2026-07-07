@@ -1,0 +1,36 @@
+{
+  "generated": "2020-01-01",
+  "industry": "memory",
+  "segments": {
+    "dram": {
+      "basis": "revenue",
+      "asOf": "2020Q1",
+      "confidence": "high",
+      "shareByHQ": { "KOR": 65, "USA": 20, "CHN": 10 },
+      "othersPct": 5,
+      "topCompanies": [],
+      "companyCount": 4,
+      "sources": []
+    },
+    "hbm": {
+      "basis": "revenue",
+      "asOf": "2020Q1",
+      "confidence": "medium",
+      "shareByHQ": { "KOR": 80, "USA": 15 },
+      "othersPct": 5,
+      "topCompanies": [],
+      "companyCount": 3,
+      "sources": []
+    },
+    "nand": {
+      "basis": "revenue",
+      "asOf": "2020Q1",
+      "confidence": "low",
+      "shareByHQ": { "KOR": 50, "JPN": 30 },
+      "othersPct": 20,
+      "topCompanies": [],
+      "companyCount": 2,
+      "sources": []
+    }
+  }
+}

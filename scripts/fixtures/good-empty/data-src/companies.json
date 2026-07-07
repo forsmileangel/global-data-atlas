@@ -1,0 +1,6 @@
+{
+  "generated": "2026-01-01",
+  "companies": [
+    { "id": "samsung-mini", "name": "Samsung Mini", "hqCountry": "KOR", "industries": ["memory"] }
+  ]
+}

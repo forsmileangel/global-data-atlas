@@ -1,0 +1,17 @@
+{
+  "generated": "2026-01-01",
+  "industries": [
+    {
+      "id": "memory",
+      "segments": [
+        { "id": "dram", "label": "DRAM", "basis": "revenue" }
+      ]
+    },
+    {
+      "id": "passive-components",
+      "segments": [
+        { "id": "mlcc", "label": "MLCC", "basis": "revenue" }
+      ]
+    }
+  ]
+}

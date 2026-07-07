@@ -1,0 +1,23 @@
+{
+  "industry": "memory",
+  "segment": "dram",
+  "basis": "revenue",
+  "asOf": "2026Q1",
+  "entries": [
+    { "companyId": "samsung-mini", "pct": 40 },
+    { "companyId": "skhynix-mini", "pct": 25 },
+    { "companyId": "micron-mini", "pct": 20 },
+    { "companyId": "cxmt-mini", "pct": 10 }
+  ],
+  "othersPct": 5,
+  "sources": [
+    {
+      "url": "https://example.com/fixtures/dram-news",
+      "publisher": "Fixture News Wire",
+      "kind": "news",
+      "accessed": "2026-04-02"
+    }
+  ],
+  "confidence": "high",
+  "notes": "bad-g4-no-institutional: only a news-kind source, no official/filing/research."
+}

@@ -30,6 +30,16 @@ export default function IndustryMap({ industryId, className = '' }: Props) {
         return response.json()
       })
       .then((geoJson) => {
+        // A few features (N. Cyprus, Somaliland, Kosovo) have no iso3 property; ECharts
+        // renders those as an unstyled default color instead of the "no data" gray. Give
+        // them their name as a stand-in iso3 so they never match real country data and
+        // fall back to the same gray as every other no-data region.
+        const features = (geoJson as { features?: { properties?: { iso3?: string; name?: string } }[] }).features ?? []
+        for (const feature of features) {
+          if (feature.properties && !feature.properties.iso3 && feature.properties.name) {
+            feature.properties.iso3 = feature.properties.name
+          }
+        }
         echarts.registerMap(MAP_NAME, geoJson as Parameters<typeof echarts.registerMap>[1])
         mapRegistered = true
         setReady(true)
@@ -41,10 +51,12 @@ export default function IndustryMap({ industryId, className = '' }: Props) {
   }, [])
 
   const option = useMemo<echarts.EChartsOption>(() => {
-    const values = atlas.countries.map((country) => ({
-      name: country.iso3,
-      value: country.strength[industryId],
-    }))
+    const values = atlas.countries
+      .filter((country) => country.mapRendered !== false)
+      .map((country) => ({
+        name: country.iso3,
+        value: country.strength[industryId],
+      }))
 
     return {
       backgroundColor: 'transparent',

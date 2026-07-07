@@ -1,0 +1,21 @@
+{
+  "industry": "passive-components",
+  "segment": "mlcc",
+  "basis": "revenue",
+  "asOf": "2026Q1",
+  "entries": [
+    { "companyId": "murata-mini", "pct": 50 },
+    { "companyId": "yageo-mini", "pct": 30 }
+  ],
+  "othersPct": 20,
+  "sources": [
+    {
+      "url": "https://example.com/fixtures/mlcc-report",
+      "publisher": "Fixture Research Co",
+      "kind": "official",
+      "accessed": "2026-04-02"
+    }
+  ],
+  "confidence": "medium",
+  "notes": "Synthetic fixture data, not real market data."
+}

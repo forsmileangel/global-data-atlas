@@ -1,0 +1,23 @@
+{
+  "industry": "memory",
+  "segment": "dram",
+  "basis": "revenue",
+  "asOf": "2026Q1",
+  "entries": [
+    { "companyId": "samsung-mini", "pct": 25 },
+    { "companyId": "skhynix-mini", "pct": 20 },
+    { "companyId": "micron-mini", "pct": 35 },
+    { "companyId": "cxmt-mini", "pct": 15 }
+  ],
+  "othersPct": 5,
+  "sources": [
+    {
+      "url": "https://example.com/fixtures/dram-report",
+      "publisher": "Fixture Research Co",
+      "kind": "research",
+      "accessed": "2026-04-02"
+    }
+  ],
+  "confidence": "high",
+  "notes": "bad-g8-range: KOR share = 45, below dram-kor-range min of 50."
+}

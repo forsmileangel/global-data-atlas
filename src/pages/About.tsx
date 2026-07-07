@@ -74,7 +74,16 @@ export default function About() {
       <section>
         <h2 className="text-xl font-bold text-stone-950">授權與延伸</h2>
         <p className="mt-3 text-sm leading-7 text-stone-600">
-          程式碼延續原 repo 的授權脈絡；第三方資料與公司公開資料仍需依各來源條款使用。這個 MVP 的重點是建立可被審查的資料格式，而不是宣稱完整涵蓋全球供應鏈。
+          本站程式碼以 MIT 授權釋出，網站骨架改造自{' '}
+          <a
+            href="https://github.com/Standing07/power-atlas"
+            target="_blank"
+            rel="noreferrer"
+            className="font-semibold text-brand-700 hover:underline"
+          >
+            Standing07/power-atlas
+          </a>
+          （MIT License），保留其 Git 歷史與授權脈絡；第三方資料與公司公開資料仍需依各來源條款使用。這個 MVP 的重點是建立可被審查的資料格式，而不是宣稱完整涵蓋全球供應鏈。
         </p>
       </section>
     </div>

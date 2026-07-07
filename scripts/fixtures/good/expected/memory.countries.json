@@ -1,0 +1,51 @@
+{
+  "generated": "2026-07-01",
+  "industry": "memory",
+  "segments": {
+    "dram": {
+      "basis": "revenue",
+      "asOf": "2026Q1",
+      "confidence": "high",
+      "shareByHQ": { "KOR": 65, "USA": 20, "CHN": 10 },
+      "othersPct": 5,
+      "topCompanies": [
+        { "companyId": "samsung-mini", "name": "Samsung Mini", "hqCountry": "KOR", "pct": 40 },
+        { "companyId": "skhynix-mini", "name": "SK Hynix Mini", "hqCountry": "KOR", "pct": 25 },
+        { "companyId": "micron-mini", "name": "Micron Mini", "hqCountry": "USA", "pct": 20 },
+        { "companyId": "cxmt-mini", "name": "CXMT Mini", "hqCountry": "CHN", "pct": 10 }
+      ],
+      "companyCount": 4,
+      "sources": [
+        {
+          "url": "https://example.com/fixtures/dram-report",
+          "publisher": "Fixture Research Co",
+          "title": "Fixture DRAM market share report",
+          "date": "2026-04-01",
+          "kind": "research",
+          "accessed": "2026-04-02"
+        }
+      ]
+    },
+    "hbm": {
+      "basis": "revenue",
+      "asOf": "2026Q1",
+      "confidence": "medium",
+      "shareByHQ": { "KOR": 80, "USA": 15 },
+      "othersPct": 5,
+      "topCompanies": [
+        { "companyId": "skhynix-mini", "name": "SK Hynix Mini", "hqCountry": "KOR", "pct": 50 },
+        { "companyId": "samsung-mini", "name": "Samsung Mini", "hqCountry": "KOR", "pct": 30 },
+        { "companyId": "micron-mini", "name": "Micron Mini", "hqCountry": "USA", "pct": 15 }
+      ],
+      "companyCount": 3,
+      "sources": [
+        {
+          "url": "https://example.com/fixtures/hbm-report",
+          "publisher": "Fixture Research Co",
+          "kind": "research",
+          "accessed": "2026-04-02"
+        }
+      ]
+    }
+  }
+}

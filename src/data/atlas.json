@@ -504,6 +504,73 @@
         "confidence": "high",
         "accessed": "2026-07-06"
       }
+    },
+    {
+      "iso3": "SGP",
+      "iso2": "SG",
+      "name": {
+        "zh": "新加坡",
+        "en": "Singapore"
+      },
+      "mapRendered": false,
+      "strength": {
+        "memory": 60,
+        "power-semiconductors": 0,
+        "passive-components": 0
+      },
+      "headline": {
+        "zh": "Micron 在新加坡設有半導體製造與區域營運據點，是記憶體供應鏈的重要一環。",
+        "en": "Micron operates semiconductor manufacturing and regional operations sites in Singapore, forming part of the memory supply chain."
+      },
+      "roles": [
+        {
+          "industryId": "memory",
+          "label": {
+            "zh": "記憶體製造與區域營運",
+            "en": "Memory manufacturing and regional operations"
+          }
+        }
+      ],
+      "source": {
+        "label": "Micron Singapore (sg.micron.com)",
+        "url": "https://sg.micron.com/",
+        "year": 2026,
+        "confidence": "medium",
+        "accessed": "2026-07-07"
+      }
+    },
+    {
+      "iso3": "AUT",
+      "iso2": "AT",
+      "name": {
+        "zh": "奧地利",
+        "en": "Austria"
+      },
+      "strength": {
+        "memory": 0,
+        "power-semiconductors": 50,
+        "passive-components": 0
+      },
+      "headline": {
+        "zh": "Infineon Technologies Austria 的總部與核心生產據點所在地（Villach），是歐洲功率半導體供應鏈的重要一環。",
+        "en": "Home to Infineon Technologies Austria's headquarters and core manufacturing site in Villach, part of Europe's power semiconductor supply base."
+      },
+      "roles": [
+        {
+          "industryId": "power-semiconductors",
+          "label": {
+            "zh": "Infineon 功率半導體總部與生產據點（Villach）",
+            "en": "Infineon power semiconductor headquarters and manufacturing site (Villach)"
+          }
+        }
+      ],
+      "source": {
+        "label": "Infineon Technologies Austria — Villach site visitor information (PDF)",
+        "url": "https://www.infineon.com/row/public/documents/regions/austria/ifat-visitor-information-villach-2023.pdf",
+        "year": 2024,
+        "confidence": "high",
+        "accessed": "2026-07-07"
+      }
     }
   ],
   "companies": [
@@ -1272,6 +1339,29 @@
         "year": 2026,
         "confidence": "medium",
         "accessed": "2026-07-06"
+      }
+    },
+    {
+      "id": "byd-semiconductor",
+      "name": "BYD Semiconductor",
+      "countryIso3": "CHN",
+      "industries": [
+        "power-semiconductors"
+      ],
+      "segments": [
+        "IGBT",
+        "power modules"
+      ],
+      "role": {
+        "zh": "中國車用 IGBT 主力供應商之一，隸屬 BYD 集團的半導體事業。",
+        "en": "One of China's leading automotive IGBT suppliers, part of the BYD group's semiconductor business."
+      },
+      "source": {
+        "label": "BYD Semiconductor (bydmicro.com)",
+        "url": "https://www.bydmicro.com/",
+        "year": 2026,
+        "confidence": "high",
+        "accessed": "2026-07-07"
       }
     }
   ]

@@ -1,0 +1,26 @@
+{
+  "generated": "2026-07-01",
+  "industry": "passive-components",
+  "segments": {
+    "mlcc": {
+      "basis": "revenue",
+      "asOf": "2026Q1",
+      "confidence": "medium",
+      "shareByHQ": { "JPN": 50, "TWN": 30 },
+      "othersPct": 20,
+      "topCompanies": [
+        { "companyId": "murata-mini", "name": "Murata Mini", "hqCountry": "JPN", "pct": 50 },
+        { "companyId": "yageo-mini", "name": "Yageo Mini", "hqCountry": "TWN", "pct": 30 }
+      ],
+      "companyCount": 2,
+      "sources": [
+        {
+          "url": "https://example.com/fixtures/mlcc-report",
+          "publisher": "Fixture Research Co",
+          "kind": "official",
+          "accessed": "2026-04-02"
+        }
+      ]
+    }
+  }
+}

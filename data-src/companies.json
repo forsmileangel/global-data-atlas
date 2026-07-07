@@ -312,6 +312,15 @@
         "power-semiconductors"
       ],
       "website": "https://www.star-power.com/en"
+    },
+    {
+      "id": "byd-semiconductor",
+      "name": "BYD Semiconductor",
+      "hqCountry": "CHN",
+      "industries": [
+        "power-semiconductors"
+      ],
+      "website": "https://www.bydmicro.com/"
     }
   ]
 }

@@ -1,0 +1,25 @@
+{
+  "industry": "memory",
+  "segment": "dram",
+  "basis": "revenue",
+  "asOf": "2026Q1",
+  "entries": [
+    { "companyId": "samsung-mini", "pct": 40 },
+    { "companyId": "skhynix-mini", "pct": 25 },
+    { "companyId": "micron-mini", "pct": 20 },
+    { "companyId": "cxmt-mini", "pct": 10 }
+  ],
+  "othersPct": 5,
+  "sources": [
+    {
+      "url": "https://example.com/fixtures/dram-report",
+      "publisher": "Fixture Research Co",
+      "title": "Fixture DRAM market share report",
+      "date": "2026-04-01",
+      "kind": "research",
+      "accessed": "2026-04-02"
+    }
+  ],
+  "confidence": "high",
+  "notes": "Synthetic fixture data, not real market data."
+}

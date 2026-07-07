@@ -1,0 +1,22 @@
+{
+  "industry": "memory",
+  "segment": "dram",
+  "asOf": "2026Q1",
+  "entries": [
+    { "companyId": "samsung-mini", "pct": "40" },
+    { "companyId": "skhynix-mini", "pct": 25 },
+    { "companyId": "micron-mini", "pct": 20 },
+    { "companyId": "cxmt-mini", "pct": 10 }
+  ],
+  "othersPct": 5,
+  "sources": [
+    {
+      "url": "https://example.com/fixtures/dram-report",
+      "publisher": "Fixture Research Co",
+      "kind": "research",
+      "accessed": "2026-04-02"
+    }
+  ],
+  "confidence": "high",
+  "notes": "bad-g1-bad-schema: missing top-level basis field, entries[0].pct is a string not a number."
+}

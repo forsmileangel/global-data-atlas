@@ -114,7 +114,12 @@ export default function Home() {
                 <Flag iso2={country.iso2} className="text-lg" />
                 <div className="min-w-0 flex-1">
                   <div className="flex items-center justify-between gap-3">
-                    <span className="truncate text-sm font-semibold text-stone-900">{pick('zh', country.name)}</span>
+                    <span className="flex min-w-0 items-center gap-1.5">
+                      <span className="truncate text-sm font-semibold text-stone-900">{pick('zh', country.name)}</span>
+                      {country.mapRendered === false && (
+                        <span className="shrink-0 rounded-full bg-stone-100 px-1.5 py-0.5 text-[10px] font-semibold text-stone-500">未顯示於地圖</span>
+                      )}
+                    </span>
                     <span className="text-xs font-bold text-brand-700">{country.strength[selectedIndustry]}</span>
                   </div>
                   <div className="mt-1 h-2 overflow-hidden rounded-full bg-stone-100">

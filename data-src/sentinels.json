@@ -15,6 +15,7 @@
     { "id": "igbt-chn-positive", "segment": "igbt-mosfet", "country": "CHN", "min": 5 },
     { "id": "country-coverage", "scope": "industry", "minCountries": 6 },
     { "id": "passive-must-include-murata", "companyId": "murata" },
-    { "id": "memory-must-include-cxmt", "companyId": "cxmt" }
+    { "id": "memory-must-include-cxmt", "companyId": "cxmt" },
+    { "id": "sic-top5-minsum", "segment": "sic", "countries": ["CHE", "DEU", "USA", "JPN", "CHN"], "minSum": 75 }
   ]
 }

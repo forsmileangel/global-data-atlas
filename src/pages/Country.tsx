@@ -41,6 +41,11 @@ export default function Country() {
         <p className="mt-4 max-w-3xl rounded-xl border border-amber-200 bg-amber-50 px-3 py-2 text-xs leading-5 text-amber-900">
           注意：下方分數是 MVP 編輯評分，僅用於探索與排序；它不是市佔率、產能或營收占比。
         </p>
+        {country.mapRendered === false && (
+          <p className="mt-2 max-w-3xl rounded-xl border border-stone-200 bg-stone-50 px-3 py-2 text-xs leading-5 text-stone-600">
+            此國家目前不在世界地圖圖資中，因此不會顯示在地圖上；仍會出現在國家與產業清單中。
+          </p>
+        )}
       </header>
 
       <section className="grid gap-6 lg:grid-cols-[0.85fr_1.15fr]">

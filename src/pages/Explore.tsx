@@ -60,6 +60,9 @@ export default function Explore() {
                     <Link to={`/country/${country.iso3}`} className="flex items-center gap-2 font-semibold text-stone-900 hover:text-brand-700">
                       <Flag iso2={country.iso2} />
                       {pick('zh', country.name)}
+                      {country.mapRendered === false && (
+                        <span className="rounded-full bg-stone-100 px-2 py-0.5 text-[10px] font-semibold text-stone-500">未顯示於地圖</span>
+                      )}
                     </Link>
                   </td>
                   {atlas.industries.map((industry) => (

@@ -1,0 +1,13 @@
+{
+  "runs": [
+    {
+      "args": [],
+      "exitCode": 0,
+      "stdoutIncludes": ["2 industries built", "0 skipped"],
+      "golden": {
+        "memory/countries.json": "expected/memory.countries.json",
+        "passive-components/countries.json": "expected/passive-components.countries.json"
+      }
+    }
+  ]
+}
