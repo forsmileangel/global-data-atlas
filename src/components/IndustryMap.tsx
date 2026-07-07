@@ -22,6 +22,18 @@ interface Props {
 const MAP_NAME = 'global-data-atlas-world'
 let mapRegistered = false
 
+// ECharts tooltips render returned strings as HTML; escape every interpolated value so
+// curated-but-external data (country names, publishers from fetched artifacts) can never
+// inject markup.
+function escapeHtml(value: string): string {
+  return value
+    .replaceAll('&', '&amp;')
+    .replaceAll('<', '&lt;')
+    .replaceAll('>', '&gt;')
+    .replaceAll('"', '&quot;')
+    .replaceAll("'", '&#39;')
+}
+
 export default function IndustryMap({ industryId, share, className = '' }: Props) {
   const navigate = useNavigate()
   const [ready, setReady] = useState(mapRegistered)
@@ -74,14 +86,16 @@ export default function IndustryMap({ industryId, share, className = '' }: Props
             const item = (Array.isArray(params) ? params[0] : params) as { name?: string | number; value?: number }
             const iso3 = String(item.name ?? '')
             const country = countryByIso3(iso3)
-            const displayName = country ? pick('zh', country.name) : iso3
+            const displayName = escapeHtml(country ? pick('zh', country.name) : iso3)
             const pct = share.segment.shareByHQ[iso3]
             if (pct === undefined) return `${displayName}<br/>此分項無市佔資料`
             const [firstSource] = share.segment.sources
-            const publisher = firstSource
-              ? firstSource.publisher + (share.segment.sources.length > 1 ? ` 等 ${share.segment.sources.length} 個來源` : '')
-              : '見來源註記'
-            return `${displayName}<br/>${share.label} 市佔（${basisLabel(share.segment.basis)} · ${formatAsOf(share.segment.asOf)}）：${pct.toFixed(1)}%<br/>來源：${publisher}`
+            const publisher = escapeHtml(
+              firstSource
+                ? firstSource.publisher + (share.segment.sources.length > 1 ? ` 等 ${share.segment.sources.length} 個來源` : '')
+                : '見來源註記'
+            )
+            return `${displayName}<br/>${escapeHtml(share.label)} 市佔（${escapeHtml(basisLabel(share.segment.basis))} · ${escapeHtml(formatAsOf(share.segment.asOf))}）：${pct.toFixed(1)}%<br/>來源：${publisher}`
           },
         },
         visualMap: {
@@ -138,8 +152,8 @@ export default function IndustryMap({ industryId, share, className = '' }: Props
           const item = (Array.isArray(params) ? params[0] : params) as { name?: string | number }
           const iso3 = String(item.name ?? '')
           const country = countryByIso3(iso3)
-          if (!country || !industry) return iso3
-          return `${pick('zh', country.name)}<br/>${pick('zh', industry.name)}編輯評分：${country.strength[industryId]}<br/>此分數尚非市佔或產能資料`
+          if (!country || !industry) return escapeHtml(iso3)
+          return `${escapeHtml(pick('zh', country.name))}<br/>${escapeHtml(pick('zh', industry.name))}編輯評分：${country.strength[industryId]}<br/>此分數尚非市佔或產能資料`
         },
       },
       visualMap: {

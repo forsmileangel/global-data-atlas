@@ -25,13 +25,34 @@ async function fetchJson<T>(url: string): Promise<T | null> {
   }
 }
 
+/** Deep shape check: a malformed artifact (hand-edited, partial write) must degrade to the
+ * editorial fallback view, never throw during render. */
+function isValidArtifact(json: IndustryCountriesArtifact | null, industryId: IndustryId): boolean {
+  if (!json || json.industry !== industryId) return false
+  if (typeof json.segments !== 'object' || json.segments === null || Array.isArray(json.segments)) return false
+  return Object.values(json.segments).every(
+    (seg) =>
+      seg !== null &&
+      typeof seg === 'object' &&
+      typeof seg.basis === 'string' &&
+      typeof seg.asOf === 'string' &&
+      typeof seg.othersPct === 'number' &&
+      Number.isFinite(seg.othersPct) &&
+      typeof seg.shareByHQ === 'object' &&
+      seg.shareByHQ !== null &&
+      !Array.isArray(seg.shareByHQ) &&
+      Object.values(seg.shareByHQ).every((v) => typeof v === 'number' && Number.isFinite(v)) &&
+      Array.isArray(seg.topCompanies) &&
+      seg.topCompanies.every((tc) => tc && typeof tc.companyId === 'string' && typeof tc.pct === 'number') &&
+      Array.isArray(seg.sources)
+  )
+}
+
 export function loadIndustryArtifact(industryId: IndustryId): Promise<IndustryCountriesArtifact | null> {
   let cached = artifactCache.get(industryId)
   if (!cached) {
     cached = fetchJson<IndustryCountriesArtifact>(`/data/${industryId}/countries.json`).then((json) =>
-      json && json.industry === industryId && typeof json.segments === 'object' && json.segments !== null
-        ? json
-        : null
+      isValidArtifact(json, industryId) ? json : null
     )
     artifactCache.set(industryId, cached)
   }

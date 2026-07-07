@@ -1,0 +1,23 @@
+{
+  "industry": "memory",
+  "segment": "dram",
+  "basis": "revenue",
+  "asOf": "2026Q1",
+  "entries": [
+    { "companyId": "samsung-mini", "pct": 30 },
+    { "companyId": "samsung-mini", "pct": 25 },
+    { "companyId": "micron-mini", "pct": 25 },
+    { "companyId": "cxmt-mini", "pct": 15 }
+  ],
+  "othersPct": 5,
+  "sources": [
+    {
+      "url": "https://example.com/fixtures/dram-report",
+      "publisher": "Fixture Research Co",
+      "kind": "research",
+      "accessed": "2026-04-02"
+    }
+  ],
+  "confidence": "high",
+  "notes": "bad-g1-duplicate-company: samsung-mini listed twice; sum still lands at 100 so G6 alone would pass."
+}

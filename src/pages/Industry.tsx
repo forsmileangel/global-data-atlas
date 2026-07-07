@@ -136,7 +136,7 @@ function SegmentShareView({ industry, artifact }: { industry: IndustryType; arti
           <h1 className="mt-2 text-3xl font-bold text-stone-950">{pick('zh', industry.name)}</h1>
           <p className="mt-4 text-sm leading-7 text-stone-600">{pick('zh', industry.summary)}</p>
           <p className="mt-4 rounded-xl border border-stone-200 bg-stone-50 px-3 py-2 text-xs leading-5 text-stone-600">
-            市佔以公司「總部所在國（by HQ）」彙總，不代表製造地或產能分布；各分項的統計基準、期別與可信度見下方徽章。
+            市佔以公司「總部所在國（by HQ）」彙總，不代表製造地或產能分布；部分機構來源未單獨列出中國等地廠商，其佔比併入「其他」。各分項的統計基準、期別與可信度見下方徽章。
           </p>
           <div className="mt-5 space-y-2">
             {industry.keyQuestions.map((question) => (

@@ -187,12 +187,18 @@ function checkTableSchema(entry, ctx) {
   if (!Array.isArray(table.entries) || table.entries.length === 0) {
     gateFail('G1', `${file}: entries must be a non-empty array`)
   } else {
+    const seenCompanyIds = new Set()
     for (const [i, e] of table.entries.entries()) {
       const p = `${file}.entries[${i}]`
       if (typeof e.companyId !== 'string' || !e.companyId) {
         gateFail('G1', `${p}.companyId is required`)
         continue
       }
+      if (seenCompanyIds.has(e.companyId)) {
+        gateFail('G1', `${p}.companyId "${e.companyId}" appears more than once in this table (would double-count its HQ share)`)
+        continue
+      }
+      seenCompanyIds.add(e.companyId)
       const company = ctx.companiesById.get(e.companyId)
       if (!company) {
         gateFail('G1', `${p}.companyId "${e.companyId}" is not registered in data-src/companies.json`)
