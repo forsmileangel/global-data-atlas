@@ -7,9 +7,11 @@ import {
   atlas,
   companiesForIndustry,
   countriesForIndustry,
+  countryByIso3,
   pick,
   type IndustryId,
 } from '../lib/atlas'
+import { availableSegments, formatAsOf, useIndustryArtifact } from '../lib/shareData'
 
 export default function Home() {
   const [selectedIndustry, setSelectedIndustry] = useState<IndustryId>('memory')
@@ -20,6 +22,12 @@ export default function Home() {
     ...atlas.countries.map((country) => country.source.url),
     ...atlas.companies.map((company) => company.source.url),
   ]).size
+  const { artifact, loading } = useIndustryArtifact(selectedIndustry)
+  const mainSegmentDef = artifact ? availableSegments(selectedIndustry, artifact)[0] : undefined
+  const mainSegment = mainSegmentDef ? artifact?.segments[mainSegmentDef.id] : undefined
+  const shareCountryRows = mainSegment
+    ? Object.entries(mainSegment.shareByHQ).sort((a, b) => b[1] - a[1]).slice(0, 6)
+    : []
 
   return (
     <div className="space-y-10 pt-8">
@@ -66,7 +74,17 @@ export default function Home() {
               查看產業細節
             </Link>
           </div>
-          <IndustryMap industryId={selectedIndustry} className="mt-3 h-[440px]" />
+          {loading ? (
+            <div className="mt-3 flex h-[440px] items-center justify-center rounded-2xl border border-stone-200 bg-white text-sm text-stone-400">
+              載入市佔資料中...
+            </div>
+          ) : (
+            <IndustryMap
+              industryId={selectedIndustry}
+              share={mainSegment ? { label: mainSegmentDef!.label, segment: mainSegment } : null}
+              className="mt-3 h-[440px]"
+            />
+          )}
         </div>
       </section>
 
@@ -98,36 +116,63 @@ export default function Home() {
           <div className="flex flex-wrap items-end justify-between gap-3">
             <div>
               <h2 className="text-xl font-bold text-stone-950">{pick('zh', currentIndustry.name)}重點國家</h2>
-              <p className="mt-1 text-sm text-stone-500">依 MVP 編輯評分排序；數值尚非市佔、產能或營收占比。</p>
+              <p className="mt-1 text-sm text-stone-500">
+                {mainSegment
+                  ? `依 ${mainSegmentDef?.label} 市佔（by HQ，${formatAsOf(mainSegment.asOf)}）排序`
+                  : '依 MVP 編輯評分排序；數值尚非市佔、產能或營收占比。'}
+              </p>
             </div>
             <Link to="/industries" className="text-sm font-semibold text-brand-700 hover:underline">
               看全部國家
             </Link>
           </div>
           <div className="mt-4 space-y-3">
-            {countries.map((country) => (
-              <Link
-                key={country.iso3}
-                to={`/country/${country.iso3}`}
-                className="flex items-center gap-3 rounded-xl border border-stone-100 px-3 py-2.5 transition hover:border-brand-200 hover:bg-brand-50/40"
-              >
-                <Flag iso2={country.iso2} className="text-lg" />
-                <div className="min-w-0 flex-1">
-                  <div className="flex items-center justify-between gap-3">
-                    <span className="flex min-w-0 items-center gap-1.5">
-                      <span className="truncate text-sm font-semibold text-stone-900">{pick('zh', country.name)}</span>
-                      {country.mapRendered === false && (
-                        <span className="shrink-0 rounded-full bg-stone-100 px-1.5 py-0.5 text-[10px] font-semibold text-stone-500">未顯示於地圖</span>
-                      )}
-                    </span>
-                    <span className="text-xs font-bold text-brand-700">{country.strength[selectedIndustry]}</span>
-                  </div>
-                  <div className="mt-1 h-2 overflow-hidden rounded-full bg-stone-100">
-                    <div className="h-full rounded-full bg-brand-500" style={{ width: `${country.strength[selectedIndustry]}%` }} />
-                  </div>
-                </div>
-              </Link>
-            ))}
+            {mainSegment
+              ? shareCountryRows.map(([iso3, pct]) => {
+                  const country = countryByIso3(iso3)
+                  return (
+                    <div
+                      key={iso3}
+                      className="flex items-center gap-3 rounded-xl border border-stone-100 px-3 py-2.5"
+                    >
+                      <Flag iso2={country?.iso2 ?? null} className="text-lg" />
+                      <div className="min-w-0 flex-1">
+                        <div className="flex items-center justify-between gap-3">
+                          <span className="truncate text-sm font-semibold text-stone-900">
+                            {country ? pick('zh', country.name) : iso3}
+                          </span>
+                          <span className="text-xs font-bold text-brand-700">{pct.toFixed(1)}%</span>
+                        </div>
+                        <div className="mt-1 h-2 overflow-hidden rounded-full bg-stone-100">
+                          <div className="h-full rounded-full bg-brand-500" style={{ width: `${Math.min(pct, 100)}%` }} />
+                        </div>
+                      </div>
+                    </div>
+                  )
+                })
+              : countries.map((country) => (
+                  <Link
+                    key={country.iso3}
+                    to={`/country/${country.iso3}`}
+                    className="flex items-center gap-3 rounded-xl border border-stone-100 px-3 py-2.5 transition hover:border-brand-200 hover:bg-brand-50/40"
+                  >
+                    <Flag iso2={country.iso2} className="text-lg" />
+                    <div className="min-w-0 flex-1">
+                      <div className="flex items-center justify-between gap-3">
+                        <span className="flex min-w-0 items-center gap-1.5">
+                          <span className="truncate text-sm font-semibold text-stone-900">{pick('zh', country.name)}</span>
+                          {country.mapRendered === false && (
+                            <span className="shrink-0 rounded-full bg-stone-100 px-1.5 py-0.5 text-[10px] font-semibold text-stone-500">未顯示於地圖</span>
+                          )}
+                        </span>
+                        <span className="text-xs font-bold text-brand-700">{country.strength[selectedIndustry]}</span>
+                      </div>
+                      <div className="mt-1 h-2 overflow-hidden rounded-full bg-stone-100">
+                        <div className="h-full rounded-full bg-brand-500" style={{ width: `${country.strength[selectedIndustry]}%` }} />
+                      </div>
+                    </div>
+                  </Link>
+                ))}
           </div>
         </div>
       </section>

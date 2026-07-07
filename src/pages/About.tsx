@@ -1,4 +1,5 @@
 import { atlas, confidenceLabel, type Confidence, type Source } from '../lib/atlas'
+import { segmentDefsFor, useBuildInfo } from '../lib/shareData'
 
 const confidenceLevels: Confidence[] = ['high', 'medium', 'low']
 
@@ -7,6 +8,7 @@ export default function About() {
     ...atlas.countries.map((country) => country.source),
     ...atlas.companies.map((company) => company.source),
   ])
+  const buildInfo = useBuildInfo()
 
   return (
     <div className="mx-auto max-w-4xl space-y-9 pt-8">
@@ -49,6 +51,44 @@ export default function About() {
           <Metric label="公司或據點樣本" value={String(atlas.companies.length)} />
         </dl>
         <p className="mt-3 text-sm text-stone-500">資料版本：{atlas.generated}</p>
+      </section>
+
+      <section>
+        <h2 className="text-xl font-bold text-stone-950">資料建置狀態</h2>
+        {buildInfo ? (
+          <div className="mt-4 space-y-3">
+            <p className="text-sm text-stone-600">建置版本：{buildInfo.generated}</p>
+            <ul className="grid gap-2 sm:grid-cols-3">
+              {atlas.industries.map((industry) => {
+                const total = segmentDefsFor(industry.id).length
+                const built = buildInfo.perIndustry[industry.id]?.segments.length ?? 0
+                const isSkipped = buildInfo.skippedIndustries.includes(industry.id)
+                return (
+                  <li key={industry.id} className="rounded-xl bg-stone-50 px-3 py-2 text-sm text-stone-700">
+                    {industry.shortName}：{isSkipped ? '建置中' : `${built}/${total} 分項已建置`}
+                  </li>
+                )
+              })}
+            </ul>
+            {buildInfo.unrenderedCountries.length > 0 && (
+              <p className="text-xs text-stone-500">
+                有市佔資料但地圖暫不能著色的國家：{buildInfo.unrenderedCountries.join('、')}
+              </p>
+            )}
+            {buildInfo.warnings.length > 0 && (
+              <div className="rounded-2xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm leading-6 text-amber-900">
+                <p className="font-semibold">資料建置警示</p>
+                <ul className="mt-1 list-disc space-y-1 pl-5">
+                  {buildInfo.warnings.map((warning) => (
+                    <li key={warning}>{warning}</li>
+                  ))}
+                </ul>
+              </div>
+            )}
+          </div>
+        ) : (
+          <p className="mt-3 text-sm text-stone-500">尚未執行市佔資料建置（npm run data）。</p>
+        )}
       </section>
 
       <section>

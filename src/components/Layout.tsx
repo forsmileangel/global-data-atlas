@@ -1,6 +1,7 @@
 import { NavLink, Outlet, ScrollRestoration } from 'react-router-dom'
 import AtlasSearch from './AtlasSearch'
 import { atlas } from '../lib/atlas'
+import { useBuildInfo } from '../lib/shareData'
 
 const navItems = [
   { to: '/', label: '首頁', end: true },
@@ -11,6 +12,7 @@ const navItems = [
 ]
 
 export default function Layout() {
+  const buildInfo = useBuildInfo()
   const navClass = ({ isActive }: { isActive: boolean }) =>
     `rounded-full px-3 py-1.5 text-sm font-medium transition ${
       isActive ? 'bg-brand-500 text-white shadow-sm' : 'text-stone-600 hover:bg-stone-100'
@@ -43,7 +45,10 @@ export default function Layout() {
       <footer className="border-t border-stone-200 bg-white py-8 text-sm text-stone-500">
         <div className="mx-auto flex max-w-7xl flex-col gap-2 px-4 sm:flex-row sm:items-center sm:justify-between">
           <p>Global Data Atlas：全球產業分布、代表公司與來源註記。</p>
-          <p>資料版本：{atlas.generated}</p>
+          <p>
+            資料版本：{atlas.generated}
+            {buildInfo && ` · 市佔建置：${buildInfo.generated}`}
+          </p>
         </div>
       </footer>
       <ScrollRestoration />
