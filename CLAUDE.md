@@ -11,6 +11,7 @@
 - `docs/V2.2-CLOSEOUT-PLAN.md` — v2.2 收尾輪:A3 merge→方法論→上線 review→部署→收尾(2026-07-07,含 D1-D4 裁決與哨兵調整,**目前執行中的 plan**)
 - `docs/V2.3-PLAN.md` — v2.3 資料補完輪:passive/power 六表 + HBM retry + 條件式全站換芯(2026-07-07;**前提是 V2.2-CLOSEOUT 完成**,含來源可行性偵察與哨兵預授權)
 - `docs/WEAKNESS-AUDIT-2026-07.md` — 弱點盤點與補強 roadmap(2026-07-07,Fable+紅隊;梯次1加固包已併入 CLOSEOUT Phase 1.5,v2.4 主軸=據點層)
+- `docs/HANDOFF-2026-07-08.md` — **最新交接**:v2.2 收尾輪完成、僅差部署(使用者 dashboard)與審2
 - `docs/HANDOFF-2026-07-07.md` — v2.1 輪交接快照
 - `docs/HANDOFF-2026-07-06.md` — V2-A 輪交接快照
 - Notion:AI 工作區 > Codex > 專案紀錄 > Global Data Atlas(Codex 維護的修改歷程與資料方法文件)
