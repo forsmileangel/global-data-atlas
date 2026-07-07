@@ -4,26 +4,31 @@
   "allowShrink": false,
   "counts": {
     "industries": 3,
-    "tablesLoaded": 0,
-    "segmentsBuilt": 0,
-    "companiesReferenced": 0,
-    "countries": 0
+    "tablesLoaded": 2,
+    "segmentsBuilt": 2,
+    "companiesReferenced": 7,
+    "countries": 4
   },
-  "perIndustry": {},
+  "perIndustry": {
+    "memory": {
+      "segments": [
+        "dram",
+        "nand"
+      ],
+      "countries": 4
+    }
+  },
   "missingSegments": [
     "chip-r",
-    "dram",
     "gan",
     "hbm",
     "igbt-mosfet",
     "inductor",
     "mlcc",
-    "nand",
     "sic"
   ],
   "unrenderedCountries": [],
   "skippedIndustries": [
-    "memory",
     "passive-components",
     "power-semiconductors"
   ],

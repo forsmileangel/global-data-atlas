@@ -1,0 +1,26 @@
+{
+  "industry": "memory",
+  "segment": "dram",
+  "basis": "revenue",
+  "asOf": "2025Q4",
+  "entries": [
+    { "companyId": "samsung-electronics", "pct": 36.0 },
+    { "companyId": "sk-hynix", "pct": 32.1 },
+    { "companyId": "micron", "pct": 22.4 },
+    { "companyId": "nanya", "pct": 1.8 },
+    { "companyId": "winbond", "pct": 0.6 }
+  ],
+  "othersPct": 7.1,
+  "sources": [
+    {
+      "url": "https://www.trendforce.com/presscenter/news/20260226-12937.html",
+      "publisher": "TrendForce",
+      "title": "Price Rally Drives 4Q25 DRAM Revenue Up 29.4%; Samsung Regains No. 1 Market Share",
+      "date": "2026-02-26",
+      "kind": "research",
+      "accessed": "2026-07-07"
+    }
+  ],
+  "confidence": "high",
+  "notes": "4Q25 DRAM revenue, total market US$53.58B. Samsung/SK hynix/Micron percentages stated verbatim by TrendForce. Nanya (1.8%) and Winbond (0.6%) derived as stated revenue (US$970M, US$297M) / stated US$53.58B total from the same release. othersPct 7.1 covers PSMC (US$33M) plus Chinese and other makers TrendForce does not break out — CXMT is not separately reported, so no CHN share is claimed (see sentinels.json note). Reviewed 2026-07-08 (delegated), see research/review-log.md."
+}

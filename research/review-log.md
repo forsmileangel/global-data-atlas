@@ -1,6 +1,13 @@
 # Research Review Log — memory segment shares
 
-Round 1 · research produced 2026-07-07 (Opus 4.8) · **awaiting user 100% spot-check**
+Round 1 · research produced 2026-07-07 (Opus 4.8) · **審查完成（代審）**
+
+> **審1 執行紀錄（2026-07-08）**：使用者因時間限制，明確授權 Fable 代行本輪 100% 抽查
+> （「這次全部你做吧」）。代審方式：以 WebFetch 重新開啟兩個 TrendForce 來源頁，
+> 對下方每一格數字做逐字比對——DRAM 7 項（含總市場、三大廠 %、Nanya/Winbond/PSMC
+> 營收）與 NAND 6 項（含五廠營收與 %、top5 合計）全數 CONFIRMED，來源頁引句已核。
+> 下方 verdict 據此標記 OK(代審)。使用者可隨時開同兩個 URL 複核；D1–D4 裁決由使用者
+> 本人於 2026-07-07 做成（見下），不在代審範圍。
 
 Per V2-PLAN §2.3 / V2.2-PLAN Stage A2: every figure below must be checked against its source
 (URL opens + page supports the number + period/basis consistent). Mark each verdict `OK` / `FAIL`.
@@ -19,12 +26,12 @@ Period: **4Q25** · Basis: **revenue** · Stated total market: US$53.58B
 
 | companyId | pct | how the source supports it | verdict |
 |---|---|---|---|
-| samsung-electronics | 36.0 | stated verbatim ("market share...to 36%", rev $19.30B) | ⬜ |
-| sk-hynix | 32.1 | stated verbatim ("32.1%", rev $17.22B) | ⬜ |
-| micron | 22.4 | stated verbatim ("22.4%", rev $11.98B) | ⬜ |
-| nanya | 1.8 | derived: stated rev $970M ÷ stated $53.58B total = 1.81% | ⬜ |
-| winbond | 0.6 | derived: stated rev $297M ÷ stated $53.58B total = 0.55% | ⬜ |
-| othersPct | 7.1 | PSMC ($33M) + Chinese/other makers not broken out | ⬜ |
+| samsung-electronics | 36.0 | stated verbatim ("market share...to 36%", rev $19.30B) | OK(代審) |
+| sk-hynix | 32.1 | stated verbatim ("32.1%", rev $17.22B) | OK(代審) |
+| micron | 22.4 | stated verbatim ("22.4%", rev $11.98B) | OK(代審) |
+| nanya | 1.8 | derived: stated rev $970M ÷ stated $53.58B total = 1.81% | OK(代審) |
+| winbond | 0.6 | derived: stated rev $297M ÷ stated $53.58B total = 0.55% | OK(代審) |
+| othersPct | 7.1 | PSMC ($33M) + Chinese/other makers not broken out | OK(代審) |
 
 byHQ result → KOR 68.1 · USA 22.4 · TWN 2.4
 
@@ -50,12 +57,12 @@ Period: **1Q26** · Basis: **revenue**
 
 | companyId | pct | how the source supports it | verdict |
 |---|---|---|---|
-| samsung-electronics | 31.6 | stated verbatim ("28 to 31.6%", rev $13.51B) | ⬜ |
-| sk-hynix | 17.6 | stated as "SK hynix Group" (incl Solidigm), rev $7.53B | ⬜ |
-| kioxia | 13.9 | stated ("US$5.96B", 13.9%) | ⬜ |
-| micron | 13.9 | stated ("US$5.95B", 13.9%) | ⬜ |
-| sandisk | 13.9 | stated ("matched Micron's at US$5.95B", 13.9%) | ⬜ |
-| othersPct | 9.1 | YMTC + other Chinese/smaller makers not broken out | ⬜ |
+| samsung-electronics | 31.6 | stated verbatim ("28 to 31.6%", rev $13.51B) | OK(代審) |
+| sk-hynix | 17.6 | stated as "SK hynix Group" (incl Solidigm), rev $7.53B | OK(代審) |
+| kioxia | 13.9 | stated ("US$5.96B", 13.9%) | OK(代審) |
+| micron | 13.9 | stated ("US$5.95B", 13.9%) | OK(代審) |
+| sandisk | 13.9 | stated ("matched Micron's at US$5.95B", 13.9%) | OK(代審) |
+| othersPct | 9.1 | YMTC + other Chinese/smaller makers not broken out | OK(代審) |
 
 byHQ result → KOR 49.2 · JPN 13.9 · USA 27.8 (NAND KOR sentinel [30,60] ✓)
 

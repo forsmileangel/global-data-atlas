@@ -1,0 +1,114 @@
+{
+  "generated": "2026-07-07",
+  "industry": "memory",
+  "segments": {
+    "dram": {
+      "basis": "revenue",
+      "asOf": "2025Q4",
+      "confidence": "high",
+      "shareByHQ": {
+        "KOR": 68.1,
+        "USA": 22.4,
+        "TWN": 2.4
+      },
+      "othersPct": 7.1,
+      "topCompanies": [
+        {
+          "companyId": "samsung-electronics",
+          "name": "Samsung Electronics",
+          "hqCountry": "KOR",
+          "pct": 36
+        },
+        {
+          "companyId": "sk-hynix",
+          "name": "SK hynix",
+          "hqCountry": "KOR",
+          "pct": 32.1
+        },
+        {
+          "companyId": "micron",
+          "name": "Micron Technology",
+          "hqCountry": "USA",
+          "pct": 22.4
+        },
+        {
+          "companyId": "nanya",
+          "name": "Nanya Technology",
+          "hqCountry": "TWN",
+          "pct": 1.8
+        },
+        {
+          "companyId": "winbond",
+          "name": "Winbond",
+          "hqCountry": "TWN",
+          "pct": 0.6
+        }
+      ],
+      "companyCount": 5,
+      "sources": [
+        {
+          "url": "https://www.trendforce.com/presscenter/news/20260226-12937.html",
+          "publisher": "TrendForce",
+          "title": "Price Rally Drives 4Q25 DRAM Revenue Up 29.4%; Samsung Regains No. 1 Market Share",
+          "date": "2026-02-26",
+          "kind": "research",
+          "accessed": "2026-07-07"
+        }
+      ]
+    },
+    "nand": {
+      "basis": "revenue",
+      "asOf": "2026Q1",
+      "confidence": "high",
+      "shareByHQ": {
+        "KOR": 49.2,
+        "USA": 27.8,
+        "JPN": 13.9
+      },
+      "othersPct": 9.1,
+      "topCompanies": [
+        {
+          "companyId": "samsung-electronics",
+          "name": "Samsung Electronics",
+          "hqCountry": "KOR",
+          "pct": 31.6
+        },
+        {
+          "companyId": "sk-hynix",
+          "name": "SK hynix",
+          "hqCountry": "KOR",
+          "pct": 17.6
+        },
+        {
+          "companyId": "kioxia",
+          "name": "Kioxia",
+          "hqCountry": "JPN",
+          "pct": 13.9
+        },
+        {
+          "companyId": "micron",
+          "name": "Micron Technology",
+          "hqCountry": "USA",
+          "pct": 13.9
+        },
+        {
+          "companyId": "sandisk",
+          "name": "SanDisk",
+          "hqCountry": "USA",
+          "pct": 13.9
+        }
+      ],
+      "companyCount": 5,
+      "sources": [
+        {
+          "url": "https://www.trendforce.com/presscenter/news/20260525-13058.html",
+          "publisher": "TrendForce",
+          "title": "Combined Revenue of Top Five Global NAND Flash Suppliers Rose by 83.7% QoQ for 1Q26 as Supply Shortages Drove Price Hikes",
+          "date": "2026-05-25",
+          "kind": "research",
+          "accessed": "2026-07-07"
+        }
+      ]
+    }
+  }
+}

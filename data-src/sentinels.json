@@ -1,11 +1,10 @@
 {
-  "generated": "2026-07-06",
-  "status": "planned",
-  "note": "Advisory guardrails for v2 shareByHQ data. These are not enforced until share tables exist.",
+  "generated": "2026-07-08",
+  "status": "active",
+  "note": "Advisory guardrails for v2 shareByHQ data; rules are evaluated only when their target segment/industry is built. 2026-07-08 adjustments (user-ratified D1 + closeout decision): (1) removed dram-chn-positive and memory-must-include-cxmt — TrendForce quarterly releases do not break out CXMT/Chinese DRAM vendors, so a CHN>0 assertion is unverifiable; restore both rules the moment a verifiable public source lists CXMT's DRAM share. (2) country-coverage minCountries lowered 6->3 — the original 6 was calibrated for editorial scores across 11 countries; under byHQ aggregation the memory HQ-country union is 4 (KOR/USA/TWN/JPN), so 6 is mathematically unreachable; revisit after the sites layer lands.",
   "rules": [
     { "id": "dram-kor-range", "segment": "dram", "country": "KOR", "min": 55, "max": 85 },
     { "id": "dram-usa-range", "segment": "dram", "country": "USA", "min": 15, "max": 35 },
-    { "id": "dram-chn-positive", "segment": "dram", "country": "CHN", "min": 0.1 },
     { "id": "nand-kor-range", "segment": "nand", "country": "KOR", "min": 30, "max": 60 },
     { "id": "hbm-kor-range", "segment": "hbm", "country": "KOR", "min": 70, "max": 100 },
     { "id": "mlcc-jpn-range", "segment": "mlcc", "country": "JPN", "min": 40, "max": 70 },
@@ -13,9 +12,8 @@
     { "id": "chip-r-twn-range", "segment": "chip-r", "country": "TWN", "min": 30, "max": 70 },
     { "id": "power-deu-range", "industry": "power-semiconductors", "country": "DEU", "min": 12, "max": 30 },
     { "id": "igbt-chn-positive", "segment": "igbt-mosfet", "country": "CHN", "min": 5 },
-    { "id": "country-coverage", "scope": "industry", "minCountries": 6 },
+    { "id": "country-coverage", "scope": "industry", "minCountries": 3 },
     { "id": "passive-must-include-murata", "companyId": "murata" },
-    { "id": "memory-must-include-cxmt", "companyId": "cxmt" },
     { "id": "sic-top5-minsum", "segment": "sic", "countries": ["CHE", "DEU", "USA", "JPN", "CHN"], "minSum": 75 }
   ]
 }

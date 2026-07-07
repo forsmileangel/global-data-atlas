@@ -1,0 +1,26 @@
+{
+  "industry": "memory",
+  "segment": "nand",
+  "basis": "revenue",
+  "asOf": "2026Q1",
+  "entries": [
+    { "companyId": "samsung-electronics", "pct": 31.6 },
+    { "companyId": "sk-hynix", "pct": 17.6 },
+    { "companyId": "kioxia", "pct": 13.9 },
+    { "companyId": "micron", "pct": 13.9 },
+    { "companyId": "sandisk", "pct": 13.9 }
+  ],
+  "othersPct": 9.1,
+  "sources": [
+    {
+      "url": "https://www.trendforce.com/presscenter/news/20260525-13058.html",
+      "publisher": "TrendForce",
+      "title": "Combined Revenue of Top Five Global NAND Flash Suppliers Rose by 83.7% QoQ for 1Q26 as Supply Shortages Drove Price Hikes",
+      "date": "2026-05-25",
+      "kind": "research",
+      "accessed": "2026-07-07"
+    }
+  ],
+  "confidence": "high",
+  "notes": "1Q26 NAND Flash revenue; all five percentages stated verbatim by TrendForce. 'SK hynix Group' 17.6% includes US-headquartered subsidiary Solidigm and is attributed in full to sk-hynix/KOR per user decision D3 (source publishes no split). SanDisk is the 2025 spinoff of Western Digital's flash business. othersPct 9.1 covers YMTC and other makers not broken out. Reviewed 2026-07-08 (delegated), see research/review-log.md."
+}
