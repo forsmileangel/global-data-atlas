@@ -1,0 +1,29 @@
+{
+  "industry": "memory",
+  "segment": "nand",
+  "basis": "revenue",
+  "asOf": "2026Q1",
+  "entries": [
+    { "companyId": "samsung-electronics", "pct": 31.6 },
+    { "companyId": "sk-hynix", "pct": 17.6 },
+    { "companyId": "kioxia", "pct": 13.9 },
+    { "companyId": "micron", "pct": 13.9 },
+    { "companyId": "sandisk", "pct": 13.9 }
+  ],
+  "othersPct": 9.1,
+  "sources": [
+    {
+      "url": "https://www.trendforce.com/presscenter/news/20260525-13058.html",
+      "publisher": "TrendForce",
+      "title": "Combined Revenue of Top Five Global NAND Flash Suppliers Rose by 83.7% QoQ for 1Q26 as Supply Shortages Drove Price Hikes",
+      "date": "2026-05-25",
+      "kind": "research",
+      "accessed": "2026-07-07"
+    }
+  ],
+  "confidence": "high",
+  "notes": "1Q26 NAND Flash revenue. All five percentages are stated verbatim by TrendForce: Samsung 31.6% (US$13.51B), SK hynix Group 17.6% (US$7.53B), Kioxia 13.9% (US$5.96B), Micron 13.9% (US$5.95B), SanDisk 13.9% (US$5.95B). byHQ note [審]: TrendForce reports 'SK hynix Group' as a single 17.6% that INCLUDES Solidigm (US-headquartered SSD subsidiary of SK hynix). This table attributes the full 17.6% to sk-hynix (companyId), so byHQ counts it as KOR. TrendForce does not publish the SK hynix / Solidigm split, so it cannot be separated without inventing numbers. If you prefer Solidigm counted as USA, that split is not available from this source. SanDisk is the standalone 2025 spinoff of Western Digital's flash business (companyId sandisk, USA) — correctly used instead of western-digital. othersPct 9.1 covers YMTC and other Chinese/smaller makers TrendForce does not break out (no NAND CHN sentinel, so this is fine). byHQ result: KOR 49.2 (sentinel [30,60] OK), JPN 13.9, USA 27.8.",
+  "newCompanies": [
+    { "name": "Solidigm", "hqCountry": "USA", "note": "SSD subsidiary of SK hynix (former Intel NAND business). TrendForce consolidates it into 'SK hynix Group' 17.6%; not separable from this source. byHQ ambiguity: legal HQ USA, parent KOR. This table counts the group under sk-hynix/KOR. Flagged for your adjudication." }
+  ]
+}

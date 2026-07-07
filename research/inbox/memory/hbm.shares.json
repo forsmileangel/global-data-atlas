@@ -1,0 +1,24 @@
+{
+  "industry": "memory",
+  "segment": "hbm",
+  "basis": "revenue",
+  "asOf": null,
+  "blocked": true,
+  "entries": [],
+  "othersPct": 100,
+  "sources": [],
+  "confidence": "low",
+  "notes": "BLOCKED — no qualifying source found this round. The HBM segment basis is 'revenue', but no free, openable source gives a quarterly HBM *revenue* share table. TrendForce's HBM Industry Analysis reports (e.g. RP260204DA3, 1Q26) are paid research downloads, and Counterpoint's HBM page is paywalled. The only openable free figure is a secondary article (marklapedus.substack.com, citing Counterpoint Research) giving Q2 2025 HBM *bit shipment* share — SK hynix 62%, Micron 21%, Samsung 17% — which is (a) bit-share not revenue-share, (b) an older period inconsistent with the DRAM 4Q25 / NAND 1Q26 tables, and (c) HBM revenue share differs materially from bit share because ASPs differ across vendors. Per the research prompt ('do not use paid-only figures; if no public source supports a segment, mark it blocked instead of guessing'), HBM is left blocked. Options for [審]: (1) purchase/authorize a TrendForce HBM report for revenue share, or (2) accept a bit-share basis for HBM (requires changing the segment's declared basis in data-src/segments.json — a schema/registry decision), or (3) ship memory with only DRAM+NAND for now and add HBM later (the UI shows only built segments, so the HBM tab simply won't appear). Bit-share reference (NOT for merge as-is): Q2 2025, Counterpoint via marklapedus.substack.com/p/sk-hynix-micron-gain-share-in-hbm — sk-hynix 62%, micron 21%, samsung-electronics 17%.",
+  "referenceOnly": {
+    "basis": "bit",
+    "asOf": "2025Q2",
+    "source": "https://marklapedus.substack.com/p/sk-hynix-micron-gain-share-in-hbm",
+    "sourceKind": "news (cites Counterpoint Research)",
+    "accessed": "2026-07-07",
+    "entries": [
+      { "companyId": "sk-hynix", "pct": 62 },
+      { "companyId": "micron", "pct": 21 },
+      { "companyId": "samsung-electronics", "pct": 17 }
+    ]
+  }
+}
