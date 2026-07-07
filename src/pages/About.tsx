@@ -32,6 +32,28 @@ export default function About() {
       </section>
 
       <section>
+        <h2 className="text-xl font-bold text-stone-950">方法論：市佔數字是怎麼來的</h2>
+        <ol className="mt-4 space-y-3 text-sm leading-7 text-stone-600">
+          <li className="rounded-2xl border border-stone-200 bg-white p-4 shadow-sm">
+            <span className="font-semibold text-stone-900">1. 公開機構資料</span>
+            ：每個分項（如 DRAM、NAND）取自研究機構公開發布的新聞稿（如 TrendForce 季度營收排名），或公司法定揭露文件。付費報告與無法公開查證的數字一律不用；找不到合格來源的分項會標示「建置中」而不是用估計值填補。
+          </li>
+          <li className="rounded-2xl border border-stone-200 bg-white p-4 shadow-sm">
+            <span className="font-semibold text-stone-900">2. 公司市佔表</span>
+            ：來源中的每一筆公司市佔都記錄出處 URL、發布者、期別與實際開啟日（accessed）。人工逐筆核對後才入庫，驗證管線會再次檢查來源等級、佔比加總與合理性哨兵。
+          </li>
+          <li className="rounded-2xl border border-stone-200 bg-white p-4 shadow-sm">
+            <span className="font-semibold text-stone-900">3. 依總部國彙總（by HQ）</span>
+            ：國家佔比 = 該國「總部」公司的市佔合計。<span className="font-semibold">這不是製造地分布</span>——例如 Micron 是美國公司，其產能分布於亞洲多地，但地圖上的美國份額包含 Micron 全部市佔；TrendForce 將含美國子公司 Solidigm 的「SK hynix 集團」整筆計入，本站據此歸入韓國。部分來源未單獨列出中國等地廠商，其佔比併入「其他」。工廠據點地圖是下一階段的建置目標。
+          </li>
+          <li className="rounded-2xl border border-stone-200 bg-white p-4 shadow-sm">
+            <span className="font-semibold text-stone-900">4. 覆蓋現況</span>
+            ：記憶體已量化（DRAM 2025Q4、NAND 2026Q1；HBM 因缺乏免費營收口徑來源暫列建置中）；功率元件與被動元件建置中，期間沿用標注免責的編輯評分。各分項的期別與可信度都顯示在頁面徽章上。
+          </li>
+        </ol>
+      </section>
+
+      <section>
         <h2 className="text-xl font-bold text-stone-950">可信度標記</h2>
         <div className="mt-4 grid gap-3 md:grid-cols-3">
           {confidenceLevels.map((level) => (
